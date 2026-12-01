@@ -1,1 +1,49 @@
-[]
+[
+  {
+    "rank": 7,
+    "query": "ftc",
+    "searchVolume": 50000,
+    "startedAt": "",
+    "endedAt": "",
+    "active": true,
+    "breakdown": [
+      "amazon prime ftc settlement eligibility rules"
+    ],
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=ftc&tz=420",
+    "increasePercentage": 1000,
+    "source": "serpapi-google-trends",
+    "text": "ftc amazon prime ftc settlement eligibility rules",
+    "trendScore": 34,
+    "detectedAt": "2026-12-01T02:00:09.790Z"
+  },
+  {
+    "rank": 50,
+    "query": "equifax settlement",
+    "searchVolume": 2000,
+    "startedAt": "",
+    "endedAt": "",
+    "active": true,
+    "breakdown": [],
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=equifax+settlement&tz=420",
+    "increasePercentage": 300,
+    "source": "serpapi-google-trends",
+    "text": "equifax settlement",
+    "trendScore": 23,
+    "detectedAt": "2026-12-01T02:00:09.790Z"
+  },
+  {
+    "rank": 143,
+    "query": "gta 6 playstation 5 refund",
+    "searchVolume": 10000,
+    "startedAt": "",
+    "endedAt": "",
+    "active": false,
+    "breakdown": [],
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=gta+6+playstation+5+refund&tz=420",
+    "increasePercentage": 600,
+    "source": "serpapi-google-trends",
+    "text": "gta 6 playstation 5 refund",
+    "trendScore": 8,
+    "detectedAt": "2026-12-01T02:00:09.790Z"
+  }
+]

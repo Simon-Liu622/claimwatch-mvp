@@ -361,7 +361,7 @@
     "officialVerified": true,
     "officialRecordId": "23V782000",
     "recallInitiationDate": "21/11/2023",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-24v763000",
@@ -387,7 +387,7 @@
     "officialVerified": true,
     "officialRecordId": "24V763000",
     "recallInitiationDate": "15/10/2024",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-24v859000",
@@ -413,37 +413,7 @@
     "officialVerified": true,
     "officialRecordId": "24V859000",
     "recallInitiationDate": "15/11/2024",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
-  },
-  {
-    "id": "ftc",
-    "slug": "ftc",
-    "title": "Ftc: Consumer Alert Monitoring",
-    "type": "settlement",
-    "status": "monitoring",
-    "company": "",
-    "brand": "",
-    "product": "ftc",
-    "category": "Consumer monitoring",
-    "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
-    "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
-    "remedy": "No consumer action is recommended until an official source is attached.",
-    "payoutAmount": "Not verified",
-    "deadline": null,
-    "officialClaimUrl": "",
-    "officialSourceUrl": "",
-    "thirdPartySourceUrl": "",
-    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=ftc&tz=420",
-    "sourceAgency": "COMPANY",
-    "sourceConfidence": "trend-only",
-    "searchVolume": 50000,
-    "trendScore": 34,
-    "matchedQueries": [
-      "ftc",
-      "amazon prime ftc settlement eligibility rules"
-    ],
-    "officialVerified": false,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "becton-dickinson-and-company-bd-spinal-tray-with-bd-whitacre-needle-22-g-x-3-5-in-lidocain",
@@ -727,7 +697,7 @@
     "officialVerified": true,
     "officialRecordId": "25V164000",
     "recallInitiationDate": "14/03/2025",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-25v315000",
@@ -753,7 +723,7 @@
     "officialVerified": true,
     "officialRecordId": "25V315000",
     "recallInitiationDate": "09/05/2025",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-24v142000",
@@ -1091,7 +1061,7 @@
     "officialVerified": true,
     "officialRecordId": "24V128000",
     "recallInitiationDate": "22/02/2024",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "fsis-fsis-issues-public-health-alert-for-various-meat-and-poultry-products-containing-fda-",
@@ -1466,35 +1436,6 @@
     "officialRecordId": "24V744000",
     "recallInitiationDate": "03/10/2024",
     "lastUpdated": "2026-06-19T20:03:11.794Z"
-  },
-  {
-    "id": "equifax-settlement",
-    "slug": "equifax-settlement",
-    "title": "Equifax Settlement: Consumer Alert Monitoring",
-    "type": "settlement",
-    "status": "monitoring",
-    "company": "",
-    "brand": "",
-    "product": "equifax settlement",
-    "category": "Consumer monitoring",
-    "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
-    "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
-    "remedy": "No consumer action is recommended until an official source is attached.",
-    "payoutAmount": "Not verified",
-    "deadline": null,
-    "officialClaimUrl": "",
-    "officialSourceUrl": "",
-    "thirdPartySourceUrl": "",
-    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=equifax+settlement&tz=420",
-    "sourceAgency": "COURT",
-    "sourceConfidence": "trend-only",
-    "searchVolume": 2000,
-    "trendScore": 23,
-    "matchedQueries": [
-      "equifax settlement"
-    ],
-    "officialVerified": false,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
   },
   {
     "id": "cpsc-26798",
@@ -2068,7 +2009,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0200-2027",
     "recallInitiationDate": "20261023",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "vitality-works-inc-365-whole-foods-market-standardized-full-spectrum-blend-ashwagandha-cap",
@@ -2250,7 +2191,7 @@
     "officialVerified": true,
     "officialRecordId": "27067",
     "recallInitiationDate": "2026-11-05T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-26506",
@@ -2725,14 +2666,14 @@
     "lastUpdated": "2026-05-11T20:03:56.394Z"
   },
   {
-    "id": "gta-6-playstation-5-refund",
-    "slug": "gta-6-playstation-5-refund",
-    "title": "Gta 6 Playstation 5 Refund: Consumer Alert Monitoring",
-    "type": "refund",
+    "id": "t-mobile-data-breach-settlement",
+    "slug": "t-mobile-data-breach-settlement",
+    "title": "T-Mobile Data Breach Settlement: Consumer Alert Monitoring",
+    "type": "settlement",
     "status": "monitoring",
     "company": "",
     "brand": "",
-    "product": "gta 6 playstation 5 refund",
+    "product": "t-mobile data breach settlement",
     "category": "Consumer monitoring",
     "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
     "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
@@ -2742,16 +2683,16 @@
     "officialClaimUrl": "",
     "officialSourceUrl": "",
     "thirdPartySourceUrl": "",
-    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=gta+6+playstation+5+refund&tz=420",
-    "sourceAgency": "COMPANY",
+    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=t-mobile+data+breach+settlement&tz=420",
+    "sourceAgency": "COURT",
     "sourceConfidence": "trend-only",
-    "searchVolume": 10000,
+    "searchVolume": 500,
     "trendScore": 8,
     "matchedQueries": [
-      "gta 6 playstation 5 refund"
+      "t-mobile data breach settlement"
     ],
     "officialVerified": false,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "eden-brothers-eden-brothers-broccoli-seeds-calabrese-sold-in-packets-net-wt-1oz-pouches",
@@ -2983,7 +2924,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "consumer-sentinel-network",
@@ -3007,7 +2948,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "ftc-refund-programs",
@@ -3031,7 +2972,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "sign-up-for-consumer-alerts",
@@ -3055,7 +2996,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "find-refund-cases",
@@ -3079,7 +3020,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "consumer-advice",
@@ -3103,7 +3044,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "visit-militaryconsumer-gov",
@@ -3127,7 +3068,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "visit-consumer-gov",
@@ -3151,7 +3092,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "ftc-refunds-to-consumers",
@@ -3175,7 +3116,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "military-consumer",
@@ -3199,7 +3140,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "consumer-gov",
@@ -3223,7 +3164,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "data-on-refunds-to-consumers",
@@ -3247,7 +3188,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-24v329000",
@@ -3273,7 +3214,7 @@
     "officialVerified": true,
     "officialRecordId": "24V329000",
     "recallInitiationDate": "10/05/2024",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-24v486000",
@@ -3299,7 +3240,7 @@
     "officialVerified": true,
     "officialRecordId": "24V486000",
     "recallInitiationDate": "28/06/2024",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-24v851000",
@@ -3325,7 +3266,7 @@
     "officialVerified": true,
     "officialRecordId": "24V851000",
     "recallInitiationDate": "20/12/2024",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-24v852000",
@@ -3351,7 +3292,7 @@
     "officialVerified": true,
     "officialRecordId": "24V852000",
     "recallInitiationDate": "08/11/2024",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-25v022000",
@@ -3377,7 +3318,7 @@
     "officialVerified": true,
     "officialRecordId": "25V022000",
     "recallInitiationDate": "17/01/2025",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-25v198000",
@@ -3403,7 +3344,7 @@
     "officialVerified": true,
     "officialRecordId": "25V198000",
     "recallInitiationDate": "28/03/2025",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-25v512000",
@@ -3429,7 +3370,7 @@
     "officialVerified": true,
     "officialRecordId": "25V512000",
     "recallInitiationDate": "08/08/2025",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-26v104000",
@@ -3455,7 +3396,7 @@
     "officialVerified": true,
     "officialRecordId": "26V104000",
     "recallInitiationDate": "21/02/2026",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-26v578000",
@@ -3481,7 +3422,7 @@
     "officialVerified": true,
     "officialRecordId": "26V578000",
     "recallInitiationDate": "09/09/2026",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-24v284000",
@@ -3507,7 +3448,7 @@
     "officialVerified": true,
     "officialRecordId": "24V284000",
     "recallInitiationDate": "19/04/2024",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-24v554000",
@@ -3533,7 +3474,7 @@
     "officialVerified": true,
     "officialRecordId": "24V554000",
     "recallInitiationDate": "24/07/2024",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-24v935000",
@@ -3559,7 +3500,7 @@
     "officialVerified": true,
     "officialRecordId": "24V935000",
     "recallInitiationDate": "17/12/2024",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-25v002000",
@@ -3585,7 +3526,7 @@
     "officialVerified": true,
     "officialRecordId": "25V002000",
     "recallInitiationDate": "07/01/2025",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "nhtsa-26v445000",
@@ -3611,7 +3552,7 @@
     "officialVerified": true,
     "officialRecordId": "26V445000",
     "recallInitiationDate": "07/07/2026",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27017",
@@ -3637,7 +3578,7 @@
     "officialVerified": true,
     "officialRecordId": "27017",
     "recallInitiationDate": "2026-10-08T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27016",
@@ -3663,7 +3604,7 @@
     "officialVerified": true,
     "officialRecordId": "27016",
     "recallInitiationDate": "2026-10-08T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27024",
@@ -3689,7 +3630,7 @@
     "officialVerified": true,
     "officialRecordId": "27024",
     "recallInitiationDate": "2026-10-15T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27025",
@@ -3715,7 +3656,7 @@
     "officialVerified": true,
     "officialRecordId": "27025",
     "recallInitiationDate": "2026-10-15T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27027",
@@ -3741,7 +3682,7 @@
     "officialVerified": true,
     "officialRecordId": "27027",
     "recallInitiationDate": "2026-10-15T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27028",
@@ -3767,7 +3708,7 @@
     "officialVerified": true,
     "officialRecordId": "27028",
     "recallInitiationDate": "2026-10-15T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27029",
@@ -3793,7 +3734,7 @@
     "officialVerified": true,
     "officialRecordId": "27029",
     "recallInitiationDate": "2026-10-15T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27026",
@@ -3819,7 +3760,7 @@
     "officialVerified": true,
     "officialRecordId": "27026",
     "recallInitiationDate": "2026-10-15T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27039",
@@ -3845,7 +3786,7 @@
     "officialVerified": true,
     "officialRecordId": "27039",
     "recallInitiationDate": "2026-10-22T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27042",
@@ -3871,7 +3812,7 @@
     "officialVerified": true,
     "officialRecordId": "27042",
     "recallInitiationDate": "2026-10-22T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27040",
@@ -3897,7 +3838,7 @@
     "officialVerified": true,
     "officialRecordId": "27040",
     "recallInitiationDate": "2026-10-22T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27038",
@@ -3923,7 +3864,7 @@
     "officialVerified": true,
     "officialRecordId": "27038",
     "recallInitiationDate": "2026-10-22T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27041",
@@ -3949,7 +3890,7 @@
     "officialVerified": true,
     "officialRecordId": "27041",
     "recallInitiationDate": "2026-10-22T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27054",
@@ -3975,7 +3916,7 @@
     "officialVerified": true,
     "officialRecordId": "27054",
     "recallInitiationDate": "2026-10-29T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27045",
@@ -4001,7 +3942,7 @@
     "officialVerified": true,
     "officialRecordId": "27045",
     "recallInitiationDate": "2026-10-29T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27060",
@@ -4027,7 +3968,7 @@
     "officialVerified": true,
     "officialRecordId": "27060",
     "recallInitiationDate": "2026-10-29T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27061",
@@ -4053,7 +3994,7 @@
     "officialVerified": true,
     "officialRecordId": "27061",
     "recallInitiationDate": "2026-10-29T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27051",
@@ -4079,7 +4020,7 @@
     "officialVerified": true,
     "officialRecordId": "27051",
     "recallInitiationDate": "2026-10-29T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27047",
@@ -4105,7 +4046,7 @@
     "officialVerified": true,
     "officialRecordId": "27047",
     "recallInitiationDate": "2026-10-29T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27058",
@@ -4131,7 +4072,7 @@
     "officialVerified": true,
     "officialRecordId": "27058",
     "recallInitiationDate": "2026-10-29T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27049",
@@ -4157,7 +4098,7 @@
     "officialVerified": true,
     "officialRecordId": "27049",
     "recallInitiationDate": "2026-10-29T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27055",
@@ -4183,7 +4124,7 @@
     "officialVerified": true,
     "officialRecordId": "27055",
     "recallInitiationDate": "2026-10-29T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27056",
@@ -4209,7 +4150,7 @@
     "officialVerified": true,
     "officialRecordId": "27056",
     "recallInitiationDate": "2026-10-29T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27050",
@@ -4235,7 +4176,7 @@
     "officialVerified": true,
     "officialRecordId": "27050",
     "recallInitiationDate": "2026-10-29T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27059",
@@ -4261,7 +4202,7 @@
     "officialVerified": true,
     "officialRecordId": "27059",
     "recallInitiationDate": "2026-10-29T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27066",
@@ -4287,7 +4228,7 @@
     "officialVerified": true,
     "officialRecordId": "27066",
     "recallInitiationDate": "2026-11-05T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27072",
@@ -4313,7 +4254,7 @@
     "officialVerified": true,
     "officialRecordId": "27072",
     "recallInitiationDate": "2026-11-05T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27065",
@@ -4339,7 +4280,7 @@
     "officialVerified": true,
     "officialRecordId": "27065",
     "recallInitiationDate": "2026-11-05T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27070",
@@ -4365,7 +4306,7 @@
     "officialVerified": true,
     "officialRecordId": "27070",
     "recallInitiationDate": "2026-11-05T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27069",
@@ -4391,7 +4332,7 @@
     "officialVerified": true,
     "officialRecordId": "27069",
     "recallInitiationDate": "2026-11-05T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27068",
@@ -4417,7 +4358,7 @@
     "officialVerified": true,
     "officialRecordId": "27068",
     "recallInitiationDate": "2026-11-05T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27071",
@@ -4443,7 +4384,7 @@
     "officialVerified": true,
     "officialRecordId": "27071",
     "recallInitiationDate": "2026-11-05T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27076",
@@ -4469,7 +4410,7 @@
     "officialVerified": true,
     "officialRecordId": "27076",
     "recallInitiationDate": "2026-11-05T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27073",
@@ -4495,7 +4436,7 @@
     "officialVerified": true,
     "officialRecordId": "27073",
     "recallInitiationDate": "2026-11-05T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27074",
@@ -4521,7 +4462,7 @@
     "officialVerified": true,
     "officialRecordId": "27074",
     "recallInitiationDate": "2026-11-05T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27064",
@@ -4547,7 +4488,7 @@
     "officialVerified": true,
     "officialRecordId": "27064",
     "recallInitiationDate": "2026-11-05T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27082",
@@ -4573,7 +4514,7 @@
     "officialVerified": true,
     "officialRecordId": "27082",
     "recallInitiationDate": "2026-11-12T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27088",
@@ -4599,7 +4540,7 @@
     "officialVerified": true,
     "officialRecordId": "27088",
     "recallInitiationDate": "2026-11-12T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27087",
@@ -4625,7 +4566,7 @@
     "officialVerified": true,
     "officialRecordId": "27087",
     "recallInitiationDate": "2026-11-12T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27086",
@@ -4651,7 +4592,7 @@
     "officialVerified": true,
     "officialRecordId": "27086",
     "recallInitiationDate": "2026-11-12T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27085",
@@ -4677,7 +4618,7 @@
     "officialVerified": true,
     "officialRecordId": "27085",
     "recallInitiationDate": "2026-11-12T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27084",
@@ -4703,7 +4644,7 @@
     "officialVerified": true,
     "officialRecordId": "27084",
     "recallInitiationDate": "2026-11-12T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27083",
@@ -4729,7 +4670,7 @@
     "officialVerified": true,
     "officialRecordId": "27083",
     "recallInitiationDate": "2026-11-12T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27096",
@@ -4755,7 +4696,7 @@
     "officialVerified": true,
     "officialRecordId": "27096",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27098",
@@ -4781,7 +4722,7 @@
     "officialVerified": true,
     "officialRecordId": "27098",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27093",
@@ -4807,7 +4748,7 @@
     "officialVerified": true,
     "officialRecordId": "27093",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27090",
@@ -4833,7 +4774,7 @@
     "officialVerified": true,
     "officialRecordId": "27090",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27092",
@@ -4859,7 +4800,7 @@
     "officialVerified": true,
     "officialRecordId": "27092",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27097",
@@ -4885,7 +4826,7 @@
     "officialVerified": true,
     "officialRecordId": "27097",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27094",
@@ -4911,7 +4852,7 @@
     "officialVerified": true,
     "officialRecordId": "27094",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27091",
@@ -4937,7 +4878,7 @@
     "officialVerified": true,
     "officialRecordId": "27091",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27099",
@@ -4963,7 +4904,7 @@
     "officialVerified": true,
     "officialRecordId": "27099",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "how-the-ftc-provides-refunds",
@@ -4987,7 +4928,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "orl-labs-llc-orl-organic-oral-care-cinnamint-toothpaste-4-oz-orl-orl-labs-llc-scottsdale-a",
@@ -5013,7 +4954,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0176-2027",
     "recallInitiationDate": "20261012",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "orl-labs-llc-orl-organic-oral-care-fresh-mint-natural-toothpaste-4-oz-orl-manufactured-in-",
@@ -5039,7 +4980,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0177-2027",
     "recallInitiationDate": "20261012",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "orl-labs-llc-orl-organic-oral-care-fresh-mint-mouthwash-16-9-oz-orl-manufactured-in-usa-or",
@@ -5065,7 +5006,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0180-2027",
     "recallInitiationDate": "20261012",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "orl-labs-llc-orl-organic-oral-care-bubblegum-kids-mouthwash-16-9-oz-orl-orl-labs-llc-scott",
@@ -5091,7 +5032,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0178-2027",
     "recallInitiationDate": "20261012",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "ibeautistore-com-umary-acido-hialuronico-also-known-as-new-hyaluronic-acid-850mg-sealed-30",
@@ -5117,7 +5058,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0189-2027",
     "recallInitiationDate": "20260422",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "sun-pharmaceutical-industries-inc-lisdexamfetamine-dimesylate-capsules-40-mg-100-count-bot",
@@ -5143,7 +5084,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0174-2027",
     "recallInitiationDate": "20261021",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "breath-of-fresh-air-pdx-llc-ground-up-nut-butter-cups-filled-with-almond-and-cashew-butter",
@@ -5169,7 +5110,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0203-2027",
     "recallInitiationDate": "20261028",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "j-f-c-international-inc-nagai-soyeat-green-branded-soy-paper-wrap-10-2-5oz-containers-in-v",
@@ -5195,7 +5136,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0201-2027",
     "recallInitiationDate": "20261022",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "snack-right-super-foods-inc-brad-s-crunchy-kale-original-2-oz-57g-bags-with",
@@ -5221,7 +5162,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0208-2027",
     "recallInitiationDate": "20261013",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "snack-right-super-foods-inc-brad-s-crunchy-kale-cheeze-it-up-2-oz-57g-bags-with",
@@ -5247,7 +5188,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0209-2027",
     "recallInitiationDate": "20261013",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "snack-right-super-foods-inc-brad-s-crunchy-kale-radical-ranch-2-oz-57g-bags-with",
@@ -5273,7 +5214,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0206-2027",
     "recallInitiationDate": "20261013",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "mana-bakery-mana-bakery-peperecha-8-oz-with",
@@ -5299,7 +5240,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0205-2027",
     "recallInitiationDate": "20260916",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "smith-teamaker-llc-smith-teamaker-wellness-tea-assortment-each-carton-consists-of-30-sache",
@@ -5325,7 +5266,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0218-2027",
     "recallInitiationDate": "20261007",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "frutas-y-hortalizas-del-sur-s-a-great-value-organic-blueberries-net-wt-10-oz-283-g-keep-fr",
@@ -5351,7 +5292,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0223-2027",
     "recallInitiationDate": "20261001",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "eros-apothecary-candy-power-for-man-organic-honey-60-pieces-packaged-in-factory-sealed-car",
@@ -5377,7 +5318,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0222-2027",
     "recallInitiationDate": "20261103",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "vitamin-cottage-natural-foods-market-inc-organic-mung-beans-2lb-907g-packed-in-a-plastic-b",
@@ -5403,7 +5344,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0210-2027",
     "recallInitiationDate": "20261019",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "frutas-y-hortalizas-del-sur-s-a-great-value-organic-triple-berry-blend-strawberries-blackb",
@@ -5429,7 +5370,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0224-2027",
     "recallInitiationDate": "20261001",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "ever-fresh-fruit-company-llc-ever-fresh-fruit-co-salted-caramel-popcorn-base-item-fcpb1861",
@@ -5455,7 +5396,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0211-2027",
     "recallInitiationDate": "20250130",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "shanghai-sanniu-food-co-ltd-sanniu-salt-and-pepper-soda-biscuits-net-wt-120g-per-bag-3-bag",
@@ -5481,7 +5422,7 @@
     "officialVerified": true,
     "officialRecordId": "100345",
     "recallInitiationDate": "20261107",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "bioquad-llc-osteodenx-dietary-supplement-capsules-bio-replenishment-for-healthy-bone-forma",
@@ -5507,7 +5448,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0230-2027",
     "recallInitiationDate": "20261113",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "tcm-product-inc-healthy-land-salmon-milt-prostar-human-energy-controls-prostate-enlargemen",
@@ -5533,7 +5474,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0213-2027",
     "recallInitiationDate": "20261102",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "rocky-mountain-nutrition-llc-pineapple-caffeine-2606161",
@@ -5559,7 +5500,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0221-2027",
     "recallInitiationDate": "20261030",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "frutas-y-hortalizas-del-sur-s-a-tader-joe-s-organic-mixed-berry-blend-strawberries-blackbe",
@@ -5585,7 +5526,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0225-2027",
     "recallInitiationDate": "20261001",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "la-fiesta-food-products-llc-duritos-ruedas-wheels-net-wt-8-oz-226-8g",
@@ -5611,7 +5552,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0219-2027",
     "recallInitiationDate": "20261109",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "rocky-mountain-nutrition-llc-island-punch-caffeine-2512293-island-punch-caffeine-2607291-a",
@@ -5637,7 +5578,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0220-2027",
     "recallInitiationDate": "20261030",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "bwi-companies-inc-broccoli-seeds-green-sprouting-calabrese-packed-in-plastic-film-bags-ite",
@@ -5663,7 +5604,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0212-2027",
     "recallInitiationDate": "20261013",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "global-mix-inc-a-niwali-tejocote-capsules-90-count-herbal-supplement-white-plastic-bottle-",
@@ -5689,7 +5630,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0214-2027",
     "recallInitiationDate": "20260921",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "smith-teamaker-llc-smith-teamaker-blend-no-40-lullaby-organic-wellness-tea-net-wt-1lb-prod",
@@ -5715,7 +5656,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0216-2027",
     "recallInitiationDate": "20261007",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "smith-teamaker-llc-smith-teamaker-lullaby-blend-no-40-net-wt-0-36lb-single-case-consists-o",
@@ -5741,7 +5682,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0215-2027",
     "recallInitiationDate": "20261007",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "smith-teamaker-llc-smith-teamaker-lullaby-blend-no-40-organic-wellness-tea-net-wt-0-4lb-pr",
@@ -5767,7 +5708,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0217-2027",
     "recallInitiationDate": "20261007",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "advanced-cosmetic-research-laboratories-inc-shield-labs-body-acne-wash-benzoyl-peroxide10-",
@@ -5793,7 +5734,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0184-2027",
     "recallInitiationDate": "20261023",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "teva-pharmaceuticals-usa-inc-dasatinib-tablets-100-mg-30-tablets-per-bottle-rx-only-manufa",
@@ -5819,7 +5760,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0193-2027",
     "recallInitiationDate": "20261103",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "unichem-pharmaceuticals-usa-inc-amiodarone-hydrochloride-tablets-usp-200-mg-60-tablets-per",
@@ -5845,7 +5786,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0183-2027",
     "recallInitiationDate": "20261030",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "sun-pharmaceutical-industries-inc-sumatriptan-and-naproxen-sodium-tablets-85mg-500mg-9-cou",
@@ -5871,7 +5812,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0187-2027",
     "recallInitiationDate": "20261027",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "leesar-inc-succinylcholine-chloride-120-mg-6ml-20-mg-ml-10-ml-syringe-rx-only-injection-fo",
@@ -5897,7 +5838,7 @@
     "officialVerified": true,
     "officialRecordId": "99984",
     "recallInitiationDate": "20260923",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "american-regent-inc-cyanocobalamin-injection-usp-1-000-mcg-ml-1-ml-in-a-2ml-multiple-dose-",
@@ -5923,7 +5864,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0190-2027",
     "recallInitiationDate": "20261103",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "km-pharmaceutical-co-ltd-foamgle-mouthwash-super-mint-allantoin-0-05-50-ml-1-69-fl-oz-per-",
@@ -5949,7 +5890,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0188-2027",
     "recallInitiationDate": "20261110",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "b-braun-medical-inc-sterile-water-for-injection-usp-2000-ml-2l-bag-b-braun-medical-inc-bet",
@@ -5975,7 +5916,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0191-2027",
     "recallInitiationDate": "20261110",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27104",
@@ -6001,7 +5942,7 @@
     "officialVerified": true,
     "officialRecordId": "27104",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27103",
@@ -6027,7 +5968,7 @@
     "officialVerified": true,
     "officialRecordId": "27103",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27101",
@@ -6053,7 +5994,7 @@
     "officialVerified": true,
     "officialRecordId": "27101",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27106",
@@ -6061,8 +6002,8 @@
     "title": "YiHe-US Recalls Easymake Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
     "type": "recall",
     "status": "active",
-    "company": "Amazon.com from March 2026 through July 2026 for about $60.",
-    "brand": "Amazon.com from March 2026 through July 2026 for about $60.",
+    "company": "Sold Online At: Amazon.com from March 2026 through July 2026 for about $60.",
+    "brand": "Sold Online At: Amazon.com from March 2026 through July 2026 for about $60.",
     "product": "Easymake Adult Portable Bed Rails",
     "category": "Consumer product recall",
     "summary": "This recall involves Easymake-branded adult portable bed rails, Model HC030-3. The recalled bed rails have a white frame with gray foam rubber grips or black foam rubber grips. The bed rails measure about 31.31 inches wide and 39.37 inches high. “Brand: easymake” and “Model: HC030-3” are printed on the packaging and on a white label on the bottom rail of the product.",
@@ -6079,7 +6020,7 @@
     "officialVerified": true,
     "officialRecordId": "27106",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27105",
@@ -6105,7 +6046,7 @@
     "officialVerified": true,
     "officialRecordId": "27105",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27109",
@@ -6131,7 +6072,7 @@
     "officialVerified": true,
     "officialRecordId": "27109",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27107",
@@ -6157,7 +6098,293 @@
     "officialVerified": true,
     "officialRecordId": "27107",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-01T02:00:09.790Z"
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
+  },
+  {
+    "id": "cardinal-health-200-llc-presource-convenience-kits-containing-recalled-welmed-extension-tu",
+    "slug": "cardinal-health-200-llc-presource-convenience-kits-containing-recalled-welmed-extension-tu",
+    "title": "Cardinal Health 200, LLC: Presource Convenience kits containing recalled WelMed Extension Tubing Sets IR SPECIAL PACK SAN73IRJC1 SAN73IRJC2 SAN73IRJC3 SAN73IRJC5 SAN7 Recall",
+    "type": "recall",
+    "status": "active",
+    "company": "Cardinal Health 200, LLC",
+    "brand": "Cardinal Health 200, LLC",
+    "product": "Presource Convenience kits containing recalled WelMed Extension Tubing Sets IR SPECIAL PACK SAN73IRJC1 SAN73IRJC2 SAN73IRJC3 SAN73IRJC5 SAN7",
+    "category": "Recall",
+    "summary": "Kits include Extension Tubing Sets recalled by supplier WelMed. Affected tubing sets may leak. Product details: Presource Convenience kits containing recalled WelMed Extension Tubing Sets IR SPECIAL PACK SAN73IRJC1 SAN73IRJC2 SAN73IRJC3 SAN73IRJC5 SAN73IRJC6 SAN73IRJC7 SAN73IRJC8 SAN73IRJC9 SAN73IRJCA SAN73IRJCB MYELOGRAM ARTHROGRAM TRAY 27-7531E MYELOGRAM II PACK SAN41...",
+    "affectedPeople": "Worldwide distribution - US Nationwide and the country of Canada.",
+    "remedy": "Affected quantity: 1,155,430",
+    "payoutAmount": "Refund, replacement, correction, or disposal if stated by the official notice",
+    "deadline": null,
+    "officialClaimUrl": "",
+    "officialSourceUrl": "https://api.fda.gov/device/enforcement.json?sort=report_date:desc&limit=15",
+    "sourceAgency": "FDA",
+    "searchVolume": "",
+    "trendScore": 0,
+    "matchedQueries": [],
+    "officialVerified": true,
+    "officialRecordId": "Z-0465-2027",
+    "recallInitiationDate": "20261001",
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
+  },
+  {
+    "id": "summit-medical-ltd-vacuum-mixing-bowl-for-pmma-bone-cement",
+    "slug": "summit-medical-ltd-vacuum-mixing-bowl-for-pmma-bone-cement",
+    "title": "Summit Medical Ltd.: Vacuum mixing bowl for PMMA bone cement Recall",
+    "type": "recall",
+    "status": "active",
+    "company": "Summit Medical Ltd.",
+    "brand": "Summit Medical Ltd.",
+    "product": "Vacuum mixing bowl for PMMA bone cement",
+    "category": "Recall",
+    "summary": "Vacuum mixing bowl for bone cement has scraper components that, due to a processing error, may lead finished device endotoxin levels to be out of specification. Product details: Vacuum mixing bowl for PMMA bone cement",
+    "affectedPeople": "US Nationwide distribution in the state of IN.",
+    "remedy": "Affected quantity: 2850",
+    "payoutAmount": "Refund, replacement, correction, or disposal if stated by the official notice",
+    "deadline": null,
+    "officialClaimUrl": "",
+    "officialSourceUrl": "https://api.fda.gov/device/enforcement.json?sort=report_date:desc&limit=15",
+    "sourceAgency": "FDA",
+    "searchVolume": "",
+    "trendScore": 0,
+    "matchedQueries": [],
+    "officialVerified": true,
+    "officialRecordId": "Z-0471-2027",
+    "recallInitiationDate": "20260902",
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
+  },
+  {
+    "id": "philips-medical-systems-nederland-b-v-philips-azurion-systems-containing-the-below-descrip",
+    "slug": "philips-medical-systems-nederland-b-v-philips-azurion-systems-containing-the-below-descrip",
+    "title": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.: Philips Azurion systems. Containing the below descriptions and corresponding Model Numbers. 1. Azurion 3 M12, Model Numbers: 722063, 722221. Recall",
+    "type": "recall",
+    "status": "active",
+    "company": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+    "brand": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+    "product": "Philips Azurion systems. Containing the below descriptions and corresponding Model Numbers. 1. Azurion 3 M12, Model Numbers: 722063, 722221.",
+    "category": "Recall",
+    "summary": "When a power supply failure occurs during a start or restart, the Power Distribution Unit does not provide the required direct current power to essential system components. As a result, the system does not successfully complete the (re-)start, imaging functionality is unavailable, and the system remains unavailable for clinical use. Product details: Philips Azurion systems. Containing the below descriptions and corresponding Model Numbers. 1. Azurion 3 M12, Model Numbers: 722063, 722221. 2. Azurion 3 M15, Model Numbers: 722064, 722222. 3. Azurion 5 M12, Model Number: 722227. 4. Azurion 5 M20, Model Number...",
+    "affectedPeople": "Worldwide distribution - US Nationwide and the countries of Afghanistan, Albania, Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Bolivia, Brazil, Brunei Darussal, Bulgaria, Canada, Chile, China, Colombia, Costa Rica, Croatia, Cyprus, Czech Republic, Denmark, Ecuador, Egypt, Estonia, Finland, France, French Polynesia, Germany, Ghana, Greece, Hong Kong, Hungary, India, Indonesia, Iran, Iraq, Ireland, Israel, Italy, Japan, Jordan, Kazakhstan, Kenya, Korea, Republic of, Kosovo, Kuwait, Lao, Latvia, Lebanon, Lithuania, Malaysia, Mexico, Mongolia, Morocco, Myanmar, Nepal, Netherlands, New Zealand, Nicaragua, Nigeria, Norway, Oman, Pakistan, Palestine, Panama, Peru, Philippines, Poland, Portugal, Puerto Rico, Reunion, Romania, Russian Fed., Saudi Arabia, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Syria, Taiwan, Thailand, Tunisia, Turrkiye, Turkmenistan, Ukraine, United Kingdom, United Arab Emirates, Uzbekistan, Vietnam, Yemen.",
+    "remedy": "Affected quantity: 2,632 units",
+    "payoutAmount": "Refund, replacement, correction, or disposal if stated by the official notice",
+    "deadline": null,
+    "officialClaimUrl": "",
+    "officialSourceUrl": "https://api.fda.gov/device/enforcement.json?sort=report_date:desc&limit=15",
+    "sourceAgency": "FDA",
+    "searchVolume": "",
+    "trendScore": 0,
+    "matchedQueries": [],
+    "officialVerified": true,
+    "officialRecordId": "Z-0482-2027",
+    "recallInitiationDate": "20261015",
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
+  },
+  {
+    "id": "roche-diagnostics-operations-inc-roche-cobas-c-303-analytical-unit-material-number-0979319",
+    "slug": "roche-diagnostics-operations-inc-roche-cobas-c-303-analytical-unit-material-number-0979319",
+    "title": "Roche Diagnostics Operations, Inc.: Roche cobas c 303 analytical unit, Material Number 09793194001, clinical chemistry analyzer Recall",
+    "type": "recall",
+    "status": "active",
+    "company": "Roche Diagnostics Operations, Inc.",
+    "brand": "Roche Diagnostics Operations, Inc.",
+    "product": "Roche cobas c 303 analytical unit, Material Number 09793194001, clinical chemistry analyzer",
+    "category": "Recall",
+    "summary": "Premature deterioration of the vacuum tubing in the cell rinse unit due to excess bending stress, which may cause pinholes, cracks or tubing rupture, and fluid to drop into random reaction cells without any system alarm, increasing the risk of erroneous patient and QC results. Product details: Roche cobas c 303 analytical unit, Material Number 09793194001, clinical chemistry analyzer",
+    "affectedPeople": "US Nationwide distribution and territory of PR.",
+    "remedy": "Affected quantity: 1002 units",
+    "payoutAmount": "Refund, replacement, correction, or disposal if stated by the official notice",
+    "deadline": null,
+    "officialClaimUrl": "",
+    "officialSourceUrl": "https://api.fda.gov/device/enforcement.json?sort=report_date:desc&limit=15",
+    "sourceAgency": "FDA",
+    "searchVolume": "",
+    "trendScore": 0,
+    "matchedQueries": [],
+    "officialVerified": true,
+    "officialRecordId": "Z-0481-2027",
+    "recallInitiationDate": "20260923",
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
+  },
+  {
+    "id": "beckman-coulter-inc-microscan-labpro-v5-0-maintenance-update-1-w-panel-update-09-dvd-kit-m",
+    "slug": "beckman-coulter-inc-microscan-labpro-v5-0-maintenance-update-1-w-panel-update-09-dvd-kit-m",
+    "title": "Beckman Coulter Inc.: MicroScan LabPro V5.0 Maintenance Update 1 W/ Panel Update 09 DVD Kit (MR): Catalog Number C82964 LabPro V5.0 Maintenance Update 1 W/ Panel  Recall",
+    "type": "recall",
+    "status": "active",
+    "company": "Beckman Coulter Inc.",
+    "brand": "Beckman Coulter Inc.",
+    "product": "MicroScan LabPro V5.0 Maintenance Update 1 W/ Panel Update 09 DVD Kit (MR): Catalog Number C82964 LabPro V5.0 Maintenance Update 1 W/ Panel ",
+    "category": "Recall",
+    "summary": "Software defects that may affect antimicrobial susceptibility testing. Product details: MicroScan LabPro V5.0 Maintenance Update 1 W/ Panel Update 09 DVD Kit (MR): Catalog Number C82964 LabPro V5.0 Maintenance Update 1 W/ Panel Update 09 DVD Kit (MR) Catalog C90384 LabPro V5.0 Maintenance Update 1 w/ Panel Update 09 (MR), Electronic",
+    "affectedPeople": "International distribution in the countries of Argentina, Bahrain, Belgium, Botswana, Brazil, Chile, Colombia, Czechia, Ecuador, France, Germany, Ghana, Greece, Guadeloupe, Hong Kong, India, Italy, Jordan, Kazakhstan, Korea Republic of, Kuwait, Martinique, Morocco, Namibia, Paraguay, Peru, Philippines, Poland, Portugal, Romania, Russian Federation, Saudi Arabia, South Africa, Spain, Switzerland, Thailand, United Arab Emirates, United Kingdom of Great Britain and Northern Ireland, Uruguay, Vietnam.",
+    "remedy": "Affected quantity: 1199",
+    "payoutAmount": "Refund, replacement, correction, or disposal if stated by the official notice",
+    "deadline": null,
+    "officialClaimUrl": "",
+    "officialSourceUrl": "https://api.fda.gov/device/enforcement.json?sort=report_date:desc&limit=15",
+    "sourceAgency": "FDA",
+    "searchVolume": "",
+    "trendScore": 0,
+    "matchedQueries": [],
+    "officialVerified": true,
+    "officialRecordId": "Z-0472-2027",
+    "recallInitiationDate": "20261005",
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
+  },
+  {
+    "id": "baxter-healthcare-corporation-voalte-nurse-call-powered-communication-system-used-in-healt",
+    "slug": "baxter-healthcare-corporation-voalte-nurse-call-powered-communication-system-used-in-healt",
+    "title": "Baxter Healthcare Corporation: Voalte Nurse Call, powered communication system used in healthcare facilities to transmit and receive patient calls, alerts, and related com Recall",
+    "type": "recall",
+    "status": "active",
+    "company": "Baxter Healthcare Corporation",
+    "brand": "Baxter Healthcare Corporation",
+    "product": "Voalte Nurse Call, powered communication system used in healthcare facilities to transmit and receive patient calls, alerts, and related com",
+    "category": "Recall",
+    "summary": "A software defect could delay staff assistance or emergency response. Product details: Voalte Nurse Call, powered communication system used in healthcare facilities to transmit and receive patient calls, alerts, and related communications between patients and caregivers, Software Version 4.1.21x, 4.2.000, and 4.2.10x",
+    "affectedPeople": "US Nationwide distribution in the states of Florida, Indiana, Louisiana, Nebraska, Nevada, New Mexico, and New York.",
+    "remedy": "Affected quantity: 4 units",
+    "payoutAmount": "Refund, replacement, correction, or disposal if stated by the official notice",
+    "deadline": null,
+    "officialClaimUrl": "",
+    "officialSourceUrl": "https://api.fda.gov/device/enforcement.json?sort=report_date:desc&limit=15",
+    "sourceAgency": "FDA",
+    "searchVolume": "",
+    "trendScore": 0,
+    "matchedQueries": [],
+    "officialVerified": true,
+    "officialRecordId": "Z-0446-2027",
+    "recallInitiationDate": "20261015",
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
+  },
+  {
+    "id": "philips-ultrasound-llc-epiq-ultrasound-systems-ref-795200-795201-795204-795205-795206-7952",
+    "slug": "philips-ultrasound-llc-epiq-ultrasound-systems-ref-795200-795201-795204-795205-795206-7952",
+    "title": "Philips Ultrasound, LLC: EPIQ Ultrasound Systems, REF: 795200, 795201, 795204, 795205, 795206, 795231, 795232, 795234, 795236, 795237, 795239, 795240, 795241, 795242 Recall",
+    "type": "recall",
+    "status": "active",
+    "company": "Philips Ultrasound, LLC",
+    "brand": "Philips Ultrasound, LLC",
+    "product": "EPIQ Ultrasound Systems, REF: 795200, 795201, 795204, 795205, 795206, 795231, 795232, 795234, 795236, 795237, 795239, 795240, 795241, 795242",
+    "category": "Recall",
+    "summary": "Diagnostic ultrasound systems have slide controls that adjust brightness range of gain compensation over a unique 2D image region, which may become unresponsive after multiple system start-ups/reboots. Rebooting systems may not recover TGC Slide Controls. The technical solution to correct affected systems was released on 15-Mar-2024. Product details: EPIQ Ultrasound Systems, REF: 795200, 795201, 795204, 795205, 795206, 795231, 795232, 795234, 795236, 795237, 795239, 795240, 795241, 795242, 795244, 795245, 795247, 795248, 795251, 795253, 795257, 795258, 795263.",
+    "affectedPeople": "US Nationwide distribution including in the states and territory of NY, CT, FL, IL, AL, CA, VA, OH, MN, AZ, IN, KY, MI, WI, MA, MO, WV, NC, GA, DC, TX, TN, PA, MD, KS, MT, HI, NH, SC, AR, ME, NE, WA, NJ, RI, CO, OK, MS, UT, PR and the countries of India, France, China, Mexico, Australia, New Zealand, Japan, Thailand, Spain, South Korea, Switzerland, Taiwan, Poland, Indonesia, Iran, Singapore, Austria, Italy, Germany, Greece, Portugal, Canada, United Kingdom, Egypt, Iceland, South Africa, Romania, Czech Republic, Costa Rica, Brazil, Lebanon, Ireland, Malaysia, Sweden, Netherlands, Slovakia, Bangladesh.",
+    "remedy": "Affected quantity: 808",
+    "payoutAmount": "Refund, replacement, correction, or disposal if stated by the official notice",
+    "deadline": null,
+    "officialClaimUrl": "",
+    "officialSourceUrl": "https://api.fda.gov/device/enforcement.json?sort=report_date:desc&limit=15",
+    "sourceAgency": "FDA",
+    "searchVolume": "",
+    "trendScore": 0,
+    "matchedQueries": [],
+    "officialVerified": true,
+    "officialRecordId": "Z-0473-2027",
+    "recallInitiationDate": "20231221",
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
+  },
+  {
+    "id": "raysearch-laboratories-ab-raystation-10b-model-build-number-10-1-0-613-radiation-therapy-t",
+    "slug": "raysearch-laboratories-ab-raystation-10b-model-build-number-10-1-0-613-radiation-therapy-t",
+    "title": "RAYSEARCH LABORATORIES AB: RayStation 10B. Model/Build Number: 10.1.0.613 Radiation Therapy Treatment Planning System Recall",
+    "type": "recall",
+    "status": "active",
+    "company": "RAYSEARCH LABORATORIES AB",
+    "brand": "RAYSEARCH LABORATORIES AB",
+    "product": "RayStation 10B. Model/Build Number: 10.1.0.613 Radiation Therapy Treatment Planning System",
+    "category": "Recall",
+    "summary": "Potential for dose deformation after using a deformable registration that expands outwards near the boundary of the original dose grid, possibly causing the clinically relevant dose to be lost. Product details: RayStation 10B. Model/Build Number: 10.1.0.613 Radiation Therapy Treatment Planning System",
+    "affectedPeople": "Worldwide - US Nationwide distribution.",
+    "remedy": "Affected quantity: 0",
+    "payoutAmount": "Refund, replacement, correction, or disposal if stated by the official notice",
+    "deadline": null,
+    "officialClaimUrl": "",
+    "officialSourceUrl": "https://api.fda.gov/device/enforcement.json?sort=report_date:desc&limit=15",
+    "sourceAgency": "FDA",
+    "searchVolume": "",
+    "trendScore": 0,
+    "matchedQueries": [],
+    "officialVerified": true,
+    "officialRecordId": "Z-0486-2027",
+    "recallInitiationDate": "20261007",
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
+  },
+  {
+    "id": "wright-medical-technology-inc-sryker-evolve-triad-drill-guide-ref-49510109-rxonly",
+    "slug": "wright-medical-technology-inc-sryker-evolve-triad-drill-guide-ref-49510109-rxonly",
+    "title": "Wright Medical Technology, Inc.: Sryker EVOLVE TRIAD Drill Guide REf: 49510109 Rxonly Recall",
+    "type": "recall",
+    "status": "active",
+    "company": "Wright Medical Technology, Inc.",
+    "brand": "Wright Medical Technology, Inc.",
+    "product": "Sryker EVOLVE TRIAD Drill Guide REf: 49510109 Rxonly",
+    "category": "Recall",
+    "summary": "The drill guide was not manufactured to specification, which may result in the drill guide fracturing under less force than intended during use. Product details: Sryker EVOLVE TRIAD Drill Guide REf: 49510109 Rxonly",
+    "affectedPeople": "US Nationwide distribution in the states of AZ, CA, CA, CO, CT, FL, IA, IL, ID, IN, KS, LA, MA, MI, MN, MO, MT, NC, NH, NJ, NM, NV, NY, OH, OK, OR, PA, TX, UT, VA, WA, WI.",
+    "remedy": "Affected quantity: 62 units",
+    "payoutAmount": "Refund, replacement, correction, or disposal if stated by the official notice",
+    "deadline": null,
+    "officialClaimUrl": "",
+    "officialSourceUrl": "https://api.fda.gov/device/enforcement.json?sort=report_date:desc&limit=15",
+    "sourceAgency": "FDA",
+    "searchVolume": "",
+    "trendScore": 0,
+    "matchedQueries": [],
+    "officialVerified": true,
+    "officialRecordId": "Z-0447-2027",
+    "recallInitiationDate": "20261006",
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
+  },
+  {
+    "id": "o-and-m-halyard-inc-generic-name-halyard-generic-name-laparoscopy-comprehensive-pack-ii-mo",
+    "slug": "o-and-m-halyard-inc-generic-name-halyard-generic-name-laparoscopy-comprehensive-pack-ii-mo",
+    "title": "O&M HALYARD INC: Generic Name: Halyard Generic Name: Laparoscopy Comprehensive Pack II Model/Catalog Number: 49332 Software Version: N/A Product Description: Recall",
+    "type": "recall",
+    "status": "active",
+    "company": "O&M HALYARD INC",
+    "brand": "O&M HALYARD INC",
+    "product": "Generic Name: Halyard Generic Name: Laparoscopy Comprehensive Pack II Model/Catalog Number: 49332 Software Version: N/A Product Description:",
+    "category": "Recall",
+    "summary": "Inconsistent latex free labeling. The laparoscopy comprehensive pack contains a component that contains \"Nature Rubber Latex\", but product labeling indicates \"Not made with natural rubber latex\". Product details: Generic Name: Halyard Generic Name: Laparoscopy Comprehensive Pack II Model/Catalog Number: 49332 Software Version: N/A Product Description: Laparoscopy Comprehensive Pack II Component: Not a component",
+    "affectedPeople": "U.S. Nationwide distribution in the states of CA and MI.",
+    "remedy": "Affected quantity: 396",
+    "payoutAmount": "Refund, replacement, correction, or disposal if stated by the official notice",
+    "deadline": null,
+    "officialClaimUrl": "",
+    "officialSourceUrl": "https://api.fda.gov/device/enforcement.json?sort=report_date:desc&limit=15",
+    "sourceAgency": "FDA",
+    "searchVolume": "",
+    "trendScore": 0,
+    "matchedQueries": [],
+    "officialVerified": true,
+    "officialRecordId": "Z-0467-2027",
+    "recallInitiationDate": "20260911",
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
+  },
+  {
+    "id": "helena-laboratories-corp-v8-serum-protein-spe-kit-cat-no-1805-containing-v8-spe-diluent-pr",
+    "slug": "helena-laboratories-corp-v8-serum-protein-spe-kit-cat-no-1805-containing-v8-spe-diluent-pr",
+    "title": "Helena Laboratories, Corp.: V8 Serum Protein SPE Kit, Cat. No.: 1805, containing V8 SPE Diluent, Product No.: 552512 Recall",
+    "type": "recall",
+    "status": "active",
+    "company": "Helena Laboratories, Corp.",
+    "brand": "Helena Laboratories, Corp.",
+    "product": "V8 Serum Protein SPE Kit, Cat. No.: 1805, containing V8 SPE Diluent, Product No.: 552512",
+    "category": "Recall",
+    "summary": "Serum protein kit has a diluent that may produce a decrease in the albumin fraction with a corresponding increase in the beta and gamma globulin fractions. Quality control may fail, with no results reported and repeat sample needed. An incorrect report could lead to unnecessary clinical workup or could mask a mild true elevation in albumin. Product details: V8 Serum Protein SPE Kit, Cat. No.: 1805, containing V8 SPE Diluent, Product No.: 552512",
+    "affectedPeople": "Worldwide - US Nationwide distribution in the states of MI, CA, TN, MS, MO, TX, IN, FL and the countries of PRY, CAN, ISR, PHL, TTO.",
+    "remedy": "Affected quantity: 121",
+    "payoutAmount": "Refund, replacement, correction, or disposal if stated by the official notice",
+    "deadline": null,
+    "officialClaimUrl": "",
+    "officialSourceUrl": "https://api.fda.gov/device/enforcement.json?sort=report_date:desc&limit=15",
+    "sourceAgency": "FDA",
+    "searchVolume": "",
+    "trendScore": 0,
+    "matchedQueries": [],
+    "officialVerified": true,
+    "officialRecordId": "Z-0469-2027",
+    "recallInitiationDate": "20260914",
+    "lastUpdated": "2026-12-02T02:25:59.537Z"
   },
   {
     "id": "cpsc-27003",

@@ -1,17 +1,29 @@
 [
   {
-    "rank": 295,
-    "query": "t-mobile data breach settlement",
-    "searchVolume": 500,
+    "rank": 61,
+    "query": "ford recalls carbon monoxide",
+    "searchVolume": 50000,
     "startedAt": "",
     "endedAt": "",
-    "active": false,
-    "breakdown": [],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=t-mobile+data+breach+settlement&tz=420",
-    "increasePercentage": 100,
+    "active": true,
+    "breakdown": [
+      "ford recalls",
+      "ford carbon monoxide vehicle recall",
+      "ford",
+      "ford recall carbon monoxide",
+      "ford vehicle cabin exhaust leak recall",
+      "ford vehicle carbon monoxide recall",
+      "ford 704000 vehicle carbon monoxide recall",
+      "ford recall",
+      "ford bronco recall",
+      "ford recalls bronco sport",
+      "ford escape recall"
+    ],
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=ford+recalls+carbon+monoxide&tz=420",
+    "increasePercentage": 200,
     "source": "serpapi-google-trends",
-    "text": "t-mobile data breach settlement",
-    "trendScore": 8,
-    "detectedAt": "2026-12-02T02:25:59.537Z"
+    "text": "ford recalls carbon monoxide ford recalls ford carbon monoxide vehicle recall ford ford recall carbon monoxide ford vehicle cabin exhaust leak recall ford vehicle carbon monoxide recall ford 704000 vehicle carbon monoxide recall ford recall ford bronco recall ford recalls bronco sport ford escape recall",
+    "trendScore": 34,
+    "detectedAt": "2026-12-03T07:16:44.109Z"
   }
 ]

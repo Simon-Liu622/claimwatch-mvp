@@ -1,33 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:16:50.992Z",
-  "count": 1,
-  "trends": [
-    {
-      "rank": 61,
-      "query": "ford recalls carbon monoxide",
-      "searchVolume": 50000,
-      "startedAt": "",
-      "endedAt": "",
-      "active": true,
-      "breakdown": [
-        "ford recalls",
-        "ford carbon monoxide vehicle recall",
-        "ford",
-        "ford recall carbon monoxide",
-        "ford vehicle cabin exhaust leak recall",
-        "ford vehicle carbon monoxide recall",
-        "ford 704000 vehicle carbon monoxide recall",
-        "ford recall",
-        "ford bronco recall",
-        "ford recalls bronco sport",
-        "ford escape recall"
-      ],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=ford+recalls+carbon+monoxide&tz=420",
-      "increasePercentage": 200,
-      "source": "serpapi-google-trends",
-      "text": "ford recalls carbon monoxide ford recalls ford carbon monoxide vehicle recall ford ford recall carbon monoxide ford vehicle cabin exhaust leak recall ford vehicle carbon monoxide recall ford 704000 vehicle carbon monoxide recall ford recall ford bronco recall ford recalls bronco sport ford escape recall",
-      "trendScore": 34,
-      "detectedAt": "2026-12-03T07:16:44.109Z"
-    }
-  ]
+  "updatedAt": "2026-12-04T07:55:48.114Z",
+  "count": 0,
+  "trends": []
 }

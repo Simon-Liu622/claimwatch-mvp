@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-07T08:07:50.690Z",
+  "updatedAt": "2026-12-08T01:58:55.039Z",
   "siteUrl": "https://simon622.shop",
   "inventory": {
-    "builtAt": "2026-12-07T08:07:50.690Z",
-    "dataItems": 1758,
-    "verifiedForPublicFeed": 1758,
-    "monitoringCandidates": 0,
-    "sitemapEntries": 2734,
-    "detailPagesTotal": 1758
+    "builtAt": "2026-12-08T01:58:55.039Z",
+    "dataItems": 1794,
+    "verifiedForPublicFeed": 1792,
+    "monitoringCandidates": 2,
+    "sitemapEntries": 2788,
+    "detailPagesTotal": 1794
   },
   "pseo": {
     "sourceAgencyPages": {
@@ -20,10 +20,10 @@
       "thin": 0,
       "total": 5
     },
-    "companyProfiles": 948,
+    "companyProfiles": 965,
     "claimTopics": {
-      "publishedCapped": 9,
-      "qualifiedPrecap": 9,
+      "publishedCapped": 12,
+      "qualifiedPrecap": 12,
       "cap": 120
     }
   },

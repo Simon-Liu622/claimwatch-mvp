@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:58:55.039Z",
+  "updatedAt": "2026-12-08T18:23:25.951Z",
   "item": {
     "id": "cpsc-27045",
     "slug": "cpsc-27045",
@@ -18,13 +18,19 @@
     "officialClaimUrl": "",
     "officialSourceUrl": "https://cpsc.gov/Recalls/2027/Fashion-Brand-Apparel-Recalls-QZH-DUAO-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
     "sourceAgency": "CPSC",
-    "searchVolume": "",
-    "trendScore": 0,
-    "matchedQueries": [],
+    "searchVolume": 20000,
+    "trendScore": 32,
+    "matchedQueries": [
+      "post cereal recall amazon aldi walmart",
+      "post cereal recall",
+      "breakfast cereal",
+      "post consumer brands berry cereal recall",
+      "post consumer brands cereal recall"
+    ],
     "officialVerified": true,
     "officialRecordId": "27045",
     "recallInitiationDate": "2026-10-29T00:00:00",
-    "lastUpdated": "2026-12-08T01:58:50.918Z",
+    "lastUpdated": "2026-12-08T18:23:22.828Z",
     "url": "https://simon622.shop/item/cpsc-27045/"
   }
 }

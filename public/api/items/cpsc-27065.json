@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:58:55.039Z",
+  "updatedAt": "2026-12-08T18:23:25.951Z",
   "item": {
     "id": "cpsc-27065",
     "slug": "cpsc-27065",
@@ -18,13 +18,19 @@
     "officialClaimUrl": "",
     "officialSourceUrl": "https://www.cpsc.gov/Recalls/2027/Bose-Recalls-Lithium-Ion-Battery-Packs-for-S1-Pro-and-S1-Pro-Bluetooth-Speaker-Systems-Due-to-Risk-of-Injury-from-Fire-and-Overheating-Hazards-0",
     "sourceAgency": "CPSC",
-    "searchVolume": "",
-    "trendScore": 0,
-    "matchedQueries": [],
+    "searchVolume": 20000,
+    "trendScore": 32,
+    "matchedQueries": [
+      "post cereal recall amazon aldi walmart",
+      "post cereal recall",
+      "breakfast cereal",
+      "post consumer brands berry cereal recall",
+      "post consumer brands cereal recall"
+    ],
     "officialVerified": true,
     "officialRecordId": "27065",
     "recallInitiationDate": "2026-11-05T00:00:00",
-    "lastUpdated": "2026-12-08T01:58:50.918Z",
+    "lastUpdated": "2026-12-08T18:23:22.828Z",
     "url": "https://simon622.shop/item/cpsc-27065/"
   }
 }

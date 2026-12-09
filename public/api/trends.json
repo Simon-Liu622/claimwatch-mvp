@@ -1,31 +1,30 @@
 {
-  "updatedAt": "2026-12-08T18:23:25.951Z",
+  "updatedAt": "2026-12-09T11:19:53.287Z",
   "count": 2,
   "trends": [
     {
-      "rank": 17,
-      "query": "post cereal recall amazon aldi walmart",
-      "searchVolume": 20000,
+      "rank": 86,
+      "query": "cereal recall 2026",
+      "searchVolume": 5000,
       "startedAt": "",
       "endedAt": "",
       "active": true,
       "breakdown": [
-        "post cereal recall",
+        "post consumer brands cereal recall",
         "breakfast cereal",
-        "post consumer brands berry cereal recall",
-        "post consumer brands cereal recall"
+        "cereal recall"
       ],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=post+cereal+recall+amazon+aldi+walmart&tz=420",
-      "increasePercentage": 500,
+      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=cereal+recall+2026&tz=420",
+      "increasePercentage": 75,
       "source": "serpapi-google-trends",
-      "text": "post cereal recall amazon aldi walmart post cereal recall breakfast cereal post consumer brands berry cereal recall post consumer brands cereal recall",
-      "trendScore": 32,
-      "detectedAt": "2026-12-08T18:23:22.828Z"
+      "text": "cereal recall 2026 post consumer brands cereal recall breakfast cereal cereal recall",
+      "trendScore": 29,
+      "detectedAt": "2026-12-09T11:19:38.357Z"
     },
     {
-      "rank": 49,
+      "rank": 33,
       "query": "apple 250 million siri settlement",
-      "searchVolume": 1000,
+      "searchVolume": 5000,
       "startedAt": "",
       "endedAt": "",
       "active": true,
@@ -35,7 +34,7 @@
       "source": "serpapi-google-trends",
       "text": "apple 250 million siri settlement",
       "trendScore": 23,
-      "detectedAt": "2026-12-08T18:23:22.828Z"
+      "detectedAt": "2026-12-09T11:19:38.357Z"
     }
   ]
 }

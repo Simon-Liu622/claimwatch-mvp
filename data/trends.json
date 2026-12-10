@@ -1,36 +1,20 @@
 [
   {
-    "rank": 86,
-    "query": "cereal recall 2026",
-    "searchVolume": 5000,
+    "rank": 28,
+    "query": "d4vd",
+    "searchVolume": 20000,
     "startedAt": "",
     "endedAt": "",
     "active": true,
     "breakdown": [
-      "post consumer brands cereal recall",
-      "breakfast cereal",
-      "cereal recall"
+      "lawsuit",
+      "celeste rivas hernandez"
     ],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=cereal+recall+2026&tz=420",
-    "increasePercentage": 75,
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=d4vd&tz=420",
+    "increasePercentage": 500,
     "source": "serpapi-google-trends",
-    "text": "cereal recall 2026 post consumer brands cereal recall breakfast cereal cereal recall",
-    "trendScore": 29,
-    "detectedAt": "2026-12-09T11:19:38.357Z"
-  },
-  {
-    "rank": 33,
-    "query": "apple 250 million siri settlement",
-    "searchVolume": 5000,
-    "startedAt": "",
-    "endedAt": "",
-    "active": true,
-    "breakdown": [],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+250+million+siri+settlement&tz=420",
-    "increasePercentage": 100,
-    "source": "serpapi-google-trends",
-    "text": "apple 250 million siri settlement",
-    "trendScore": 23,
-    "detectedAt": "2026-12-09T11:19:38.357Z"
+    "text": "d4vd lawsuit celeste rivas hernandez",
+    "trendScore": 28,
+    "detectedAt": "2026-12-10T02:59:30.500Z"
   }
 ]

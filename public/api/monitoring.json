@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-09T11:19:53.287Z",
+  "updatedAt": "2026-12-10T02:59:33.861Z",
   "count": 1,
   "items": [
     {
-      "id": "apple-250-million-siri-settlement",
-      "slug": "apple-250-million-siri-settlement",
-      "title": "Apple 250 Million Siri Settlement: Consumer Alert Monitoring",
-      "type": "settlement",
+      "id": "d4vd",
+      "slug": "d4vd",
+      "title": "D4vd: Consumer Alert Monitoring",
+      "type": "lawsuit",
       "status": "monitoring",
       "company": "",
       "brand": "",
-      "product": "apple 250 million siri settlement",
+      "product": "d4vd",
       "category": "Consumer monitoring",
       "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
       "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
@@ -20,16 +20,18 @@
       "officialClaimUrl": "",
       "officialSourceUrl": "",
       "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+250+million+siri+settlement&tz=420",
-      "sourceAgency": "COURT",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=d4vd&tz=420",
+      "sourceAgency": "COMPANY",
       "sourceConfidence": "trend-only",
-      "searchVolume": 5000,
-      "trendScore": 23,
+      "searchVolume": 20000,
+      "trendScore": 28,
       "matchedQueries": [
-        "apple 250 million siri settlement"
+        "d4vd",
+        "lawsuit",
+        "celeste rivas hernandez"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-09T11:19:38.357Z"
+      "lastUpdated": "2026-12-10T02:59:30.500Z"
     }
   ]
 }

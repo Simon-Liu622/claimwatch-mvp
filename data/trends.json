@@ -1,81 +1,38 @@
 [
   {
-    "rank": 18,
-    "query": "apple iphone lawsuit claim deadline",
-    "searchVolume": 10000,
-    "startedAt": "",
-    "endedAt": "",
-    "active": true,
-    "breakdown": [
-      "apple iphone settlement"
-    ],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+iphone+lawsuit+claim+deadline&tz=420",
-    "increasePercentage": 500,
-    "source": "serpapi-google-trends",
-    "text": "apple iphone lawsuit claim deadline apple iphone settlement",
-    "trendScore": 42,
-    "detectedAt": "2026-12-10T22:40:56.531Z"
-  },
-  {
-    "rank": 54,
+    "rank": 42,
     "query": "nutribullet recall",
-    "searchVolume": 1000,
+    "searchVolume": 20000,
     "startedAt": "",
     "endedAt": "",
     "active": true,
     "breakdown": [
-      "blender"
+      "nutribullet recall 2026",
+      "nutribullet blenders recalled",
+      "nutribullet"
     ],
     "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=nutribullet+recall&tz=420",
-    "increasePercentage": 300,
+    "increasePercentage": 200,
     "source": "serpapi-google-trends",
-    "text": "nutribullet recall blender",
-    "trendScore": 25,
-    "detectedAt": "2026-12-10T22:40:56.531Z"
+    "text": "nutribullet recall nutribullet recall 2026 nutribullet blenders recalled nutribullet",
+    "trendScore": 30,
+    "detectedAt": "2026-12-11T15:03:40.323Z"
   },
   {
-    "rank": 41,
-    "query": "kroger walmart aldi cereal recall",
+    "rank": 146,
+    "query": "cereals recalled nationwide",
     "searchVolume": 5000,
     "startedAt": "",
     "endedAt": "",
-    "active": true,
-    "breakdown": [],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=kroger+walmart+aldi+cereal+recall&tz=420",
+    "active": false,
+    "breakdown": [
+      "kroger walmart aldi cereal recall"
+    ],
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=cereals+recalled+nationwide&tz=420",
     "increasePercentage": 400,
     "source": "serpapi-google-trends",
-    "text": "kroger walmart aldi cereal recall",
-    "trendScore": 23,
-    "detectedAt": "2026-12-10T22:40:56.531Z"
-  },
-  {
-    "rank": 122,
-    "query": "kwik trip gas prices lawsuit",
-    "searchVolume": 2000,
-    "startedAt": "",
-    "endedAt": "",
-    "active": false,
-    "breakdown": [],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=kwik+trip+gas+prices+lawsuit&tz=420",
-    "increasePercentage": 200,
-    "source": "serpapi-google-trends",
-    "text": "kwik trip gas prices lawsuit",
-    "trendScore": 8,
-    "detectedAt": "2026-12-10T22:40:56.531Z"
-  },
-  {
-    "rank": 126,
-    "query": "lawsuit",
-    "searchVolume": 5000,
-    "startedAt": "",
-    "endedAt": "",
-    "active": false,
-    "breakdown": [],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=lawsuit&tz=420",
-    "increasePercentage": 200,
-    "source": "serpapi-google-trends",
-    "text": "lawsuit",
-    "trendScore": 8,
-    "detectedAt": "2026-12-10T22:40:56.531Z"
+    "text": "cereals recalled nationwide kroger walmart aldi cereal recall",
+    "trendScore": 10,
+    "detectedAt": "2026-12-11T15:03:40.323Z"
   }
 ]

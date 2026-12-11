@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:41:15.022Z",
+  "updatedAt": "2026-12-11T15:03:54.158Z",
   "item": {
     "id": "nutribullet-recall",
     "slug": "nutribullet-recall",
@@ -21,14 +21,17 @@
     "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=nutribullet+recall&tz=420",
     "sourceAgency": "COMPANY",
     "sourceConfidence": "trend-only",
-    "searchVolume": 1000,
-    "trendScore": 25,
+    "searchVolume": 20000,
+    "trendScore": 30,
     "matchedQueries": [
       "nutribullet recall",
-      "blender"
+      "blender",
+      "nutribullet recall 2026",
+      "nutribullet blenders recalled",
+      "nutribullet"
     ],
     "officialVerified": false,
-    "lastUpdated": "2026-12-10T22:40:56.531Z",
+    "lastUpdated": "2026-12-11T15:03:40.323Z",
     "url": "https://simon622.shop/item/nutribullet-recall/"
   }
 }

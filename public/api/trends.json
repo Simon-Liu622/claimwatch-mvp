@@ -1,42 +1,27 @@
 {
-  "updatedAt": "2026-12-11T15:03:54.158Z",
-  "count": 2,
+  "updatedAt": "2026-12-12T09:32:42.825Z",
+  "count": 1,
   "trends": [
     {
-      "rank": 42,
-      "query": "nutribullet recall",
+      "rank": 36,
+      "query": "mark kelly",
       "searchVolume": 20000,
       "startedAt": "",
       "endedAt": "",
       "active": true,
       "breakdown": [
-        "nutribullet recall 2026",
-        "nutribullet blenders recalled",
-        "nutribullet"
+        "pete hegseth mark kelly dispute",
+        "mark kelly military rank dispute",
+        "mark kelly troops video lawsuit",
+        "pete hegseth mark kelly",
+        "mark kelly pentagon retaliation ruling"
       ],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=nutribullet+recall&tz=420",
-      "increasePercentage": 200,
+      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=mark+kelly&tz=420",
+      "increasePercentage": 100,
       "source": "serpapi-google-trends",
-      "text": "nutribullet recall nutribullet recall 2026 nutribullet blenders recalled nutribullet",
-      "trendScore": 30,
-      "detectedAt": "2026-12-11T15:03:40.323Z"
-    },
-    {
-      "rank": 146,
-      "query": "cereals recalled nationwide",
-      "searchVolume": 5000,
-      "startedAt": "",
-      "endedAt": "",
-      "active": false,
-      "breakdown": [
-        "kroger walmart aldi cereal recall"
-      ],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=cereals+recalled+nationwide&tz=420",
-      "increasePercentage": 400,
-      "source": "serpapi-google-trends",
-      "text": "cereals recalled nationwide kroger walmart aldi cereal recall",
-      "trendScore": 10,
-      "detectedAt": "2026-12-11T15:03:40.323Z"
+      "text": "mark kelly pete hegseth mark kelly dispute mark kelly military rank dispute mark kelly troops video lawsuit pete hegseth mark kelly mark kelly pentagon retaliation ruling",
+      "trendScore": 34,
+      "detectedAt": "2026-12-12T09:32:40.314Z"
     }
   ]
 }

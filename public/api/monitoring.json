@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T15:03:54.158Z",
+  "updatedAt": "2026-12-12T09:32:42.825Z",
   "count": 1,
   "items": [
     {
-      "id": "nutribullet-recall",
-      "slug": "nutribullet-recall",
-      "title": "Nutribullet Recall: Consumer Alert Monitoring",
-      "type": "recall",
+      "id": "mark-kelly",
+      "slug": "mark-kelly",
+      "title": "Mark Kelly: Consumer Alert Monitoring",
+      "type": "lawsuit",
       "status": "monitoring",
       "company": "",
       "brand": "",
-      "product": "nutribullet recall",
-      "category": "Recall monitoring",
+      "product": "mark kelly",
+      "category": "Consumer monitoring",
       "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
       "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
       "remedy": "No consumer action is recommended until an official source is attached.",
@@ -20,20 +20,21 @@
       "officialClaimUrl": "",
       "officialSourceUrl": "",
       "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=nutribullet+recall&tz=420",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=mark+kelly&tz=420",
       "sourceAgency": "COMPANY",
       "sourceConfidence": "trend-only",
       "searchVolume": 20000,
-      "trendScore": 30,
+      "trendScore": 34,
       "matchedQueries": [
-        "nutribullet recall",
-        "blender",
-        "nutribullet recall 2026",
-        "nutribullet blenders recalled",
-        "nutribullet"
+        "mark kelly",
+        "pete hegseth mark kelly dispute",
+        "mark kelly military rank dispute",
+        "mark kelly troops video lawsuit",
+        "pete hegseth mark kelly",
+        "mark kelly pentagon retaliation ruling"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-11T15:03:40.323Z"
+      "lastUpdated": "2026-12-12T09:32:40.314Z"
     }
   ]
 }

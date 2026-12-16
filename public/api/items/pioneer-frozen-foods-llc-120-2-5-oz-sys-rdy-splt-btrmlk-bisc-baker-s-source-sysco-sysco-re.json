@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:32:36.976Z",
+  "updatedAt": "2026-12-16T21:02:45.370Z",
   "item": {
     "id": "pioneer-frozen-foods-llc-120-2-5-oz-sys-rdy-splt-btrmlk-bisc-baker-s-source-sysco-sysco-re",
     "slug": "pioneer-frozen-foods-llc-120-2-5-oz-sys-rdy-splt-btrmlk-bisc-baker-s-source-sysco-sysco-re",
@@ -18,13 +18,15 @@
     "officialClaimUrl": "",
     "officialSourceUrl": "https://api.fda.gov/food/enforcement.json?sort=report_date:desc&limit=25",
     "sourceAgency": "FDA",
-    "searchVolume": "",
-    "trendScore": 0,
-    "matchedQueries": [],
+    "searchVolume": 2000,
+    "trendScore": 16,
+    "matchedQueries": [
+      "fda listeria recall frozen biscuits"
+    ],
     "officialVerified": true,
     "officialRecordId": "H-0259-2027",
     "recallInitiationDate": "20261103",
-    "lastUpdated": "2026-12-16T08:32:34.678Z",
+    "lastUpdated": "2026-12-16T21:02:41.910Z",
     "url": "https://simon622.shop/item/pioneer-frozen-foods-llc-120-2-5-oz-sys-rdy-splt-btrmlk-bisc-baker-s-source-sysco-sysco-re/"
   }
 }

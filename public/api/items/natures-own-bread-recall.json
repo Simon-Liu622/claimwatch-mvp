@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-16T21:02:45.370Z",
+  "updatedAt": "2026-12-17T05:51:00.708Z",
   "item": {
-    "id": "aluminum-in-bread-recall",
-    "slug": "aluminum-in-bread-recall",
-    "title": "Aluminum In Bread Recall: Consumer Alert Monitoring",
+    "id": "natures-own-bread-recall",
+    "slug": "natures-own-bread-recall",
+    "title": "Natures Own Bread Recall: Consumer Alert Monitoring",
     "type": "recall",
     "status": "monitoring",
     "company": "",
     "brand": "",
-    "product": "aluminum in bread recall",
+    "product": "natures own bread recall",
     "category": "Recall monitoring",
     "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
     "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
@@ -18,20 +18,16 @@
     "officialClaimUrl": "",
     "officialSourceUrl": "",
     "thirdPartySourceUrl": "",
-    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=aluminum+in+bread+recall&tz=420",
+    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=natures+own+bread+recall&tz=420",
     "sourceAgency": "COMPANY",
     "sourceConfidence": "trend-only",
-    "searchVolume": 20000,
-    "trendScore": 32,
+    "searchVolume": 500,
+    "trendScore": 8,
     "matchedQueries": [
-      "aluminum in bread recall",
-      "dave's killer bread recall",
-      "natures own bread recall",
-      "daves bread recall",
-      "bread recall today"
+      "natures own bread recall"
     ],
     "officialVerified": false,
-    "lastUpdated": "2026-12-16T21:02:41.910Z",
-    "url": "https://simon622.shop/item/aluminum-in-bread-recall/"
+    "lastUpdated": "2026-12-17T05:50:56.035Z",
+    "url": "https://simon622.shop/item/natures-own-bread-recall/"
   }
 }

@@ -1,88 +1,51 @@
 {
-  "updatedAt": "2026-12-16T21:02:45.370Z",
-  "count": 5,
+  "updatedAt": "2026-12-17T05:51:00.708Z",
+  "count": 3,
   "trends": [
     {
-      "rank": 34,
-      "query": "aluminum in bread recall",
-      "searchVolume": 20000,
-      "startedAt": "",
-      "endedAt": "",
-      "active": true,
-      "breakdown": [
-        "dave's killer bread recall",
-        "natures own bread recall",
-        "daves bread recall",
-        "bread recall today"
-      ],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=aluminum+in+bread+recall&tz=420",
-      "increasePercentage": 300,
-      "source": "serpapi-google-trends",
-      "text": "aluminum in bread recall dave's killer bread recall natures own bread recall daves bread recall bread recall today",
-      "trendScore": 32,
-      "detectedAt": "2026-12-16T21:02:41.910Z"
-    },
-    {
-      "rank": 22,
+      "rank": 159,
       "query": "apple iphone settlement claim",
       "searchVolume": 5000,
       "startedAt": "",
       "endedAt": "",
-      "active": true,
+      "active": false,
       "breakdown": [],
       "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+iphone+settlement+claim&tz=420",
       "increasePercentage": 300,
       "source": "serpapi-google-trends",
       "text": "apple iphone settlement claim",
-      "trendScore": 31,
-      "detectedAt": "2026-12-16T21:02:41.910Z"
-    },
-    {
-      "rank": 156,
-      "query": "fda listeria recall frozen biscuits",
-      "searchVolume": 2000,
-      "startedAt": "",
-      "endedAt": "",
-      "active": false,
-      "breakdown": [],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=fda+listeria+recall+frozen+biscuits&tz=420",
-      "increasePercentage": 75,
-      "source": "serpapi-google-trends",
-      "text": "fda listeria recall frozen biscuits",
       "trendScore": 16,
-      "detectedAt": "2026-12-16T21:02:41.910Z"
+      "detectedAt": "2026-12-17T05:50:56.035Z"
     },
     {
-      "rank": 117,
+      "rank": 214,
       "query": "walmart canned peaches recall",
       "searchVolume": 5000,
       "startedAt": "",
       "endedAt": "",
       "active": false,
-      "breakdown": [
-        "allrecipes"
-      ],
+      "breakdown": [],
       "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=walmart+canned+peaches+recall&tz=420",
       "increasePercentage": 500,
       "source": "serpapi-google-trends",
-      "text": "walmart canned peaches recall allrecipes",
-      "trendScore": 10,
-      "detectedAt": "2026-12-16T21:02:41.910Z"
+      "text": "walmart canned peaches recall",
+      "trendScore": 8,
+      "detectedAt": "2026-12-17T05:50:56.035Z"
     },
     {
-      "rank": 293,
-      "query": "maren wade taylor swift lawsuit",
-      "searchVolume": 1000,
+      "rank": 335,
+      "query": "natures own bread recall",
+      "searchVolume": 500,
       "startedAt": "",
       "endedAt": "",
       "active": false,
       "breakdown": [],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=maren+wade+taylor+swift+lawsuit&tz=420",
+      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=natures+own+bread+recall&tz=420",
       "increasePercentage": 75,
       "source": "serpapi-google-trends",
-      "text": "maren wade taylor swift lawsuit",
+      "text": "natures own bread recall",
       "trendScore": 8,
-      "detectedAt": "2026-12-16T21:02:41.910Z"
+      "detectedAt": "2026-12-17T05:50:56.035Z"
     }
   ]
 }

@@ -1,7 +1,38 @@
 {
-  "updatedAt": "2026-12-17T05:51:00.708Z",
+  "updatedAt": "2026-12-17T13:02:11.962Z",
   "count": 3,
   "items": [
+    {
+      "id": "daves-bread-recall",
+      "slug": "daves-bread-recall",
+      "title": "Daves Bread Recall: Consumer Alert Monitoring",
+      "type": "recall",
+      "status": "monitoring",
+      "company": "",
+      "brand": "",
+      "product": "daves bread recall",
+      "category": "Recall monitoring",
+      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
+      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
+      "remedy": "No consumer action is recommended until an official source is attached.",
+      "payoutAmount": "Not verified",
+      "deadline": null,
+      "officialClaimUrl": "",
+      "officialSourceUrl": "",
+      "thirdPartySourceUrl": "",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=daves+bread+recall&tz=420",
+      "sourceAgency": "COMPANY",
+      "sourceConfidence": "trend-only",
+      "searchVolume": 1000,
+      "trendScore": 27,
+      "matchedQueries": [
+        "daves bread recall",
+        "natures own bread recall",
+        "dave killer bread recalled"
+      ],
+      "officialVerified": false,
+      "lastUpdated": "2026-12-17T13:02:06.343Z"
+    },
     {
       "id": "apple-iphone-settlement-claim",
       "slug": "apple-iphone-settlement-claim",
@@ -29,7 +60,7 @@
         "apple iphone settlement claim"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-17T05:50:56.035Z"
+      "lastUpdated": "2026-12-17T13:02:06.343Z"
     },
     {
       "id": "walmart-canned-peaches-recall",
@@ -59,36 +90,7 @@
         "allrecipes"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-17T05:50:56.035Z"
-    },
-    {
-      "id": "natures-own-bread-recall",
-      "slug": "natures-own-bread-recall",
-      "title": "Natures Own Bread Recall: Consumer Alert Monitoring",
-      "type": "recall",
-      "status": "monitoring",
-      "company": "",
-      "brand": "",
-      "product": "natures own bread recall",
-      "category": "Recall monitoring",
-      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
-      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
-      "remedy": "No consumer action is recommended until an official source is attached.",
-      "payoutAmount": "Not verified",
-      "deadline": null,
-      "officialClaimUrl": "",
-      "officialSourceUrl": "",
-      "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=natures+own+bread+recall&tz=420",
-      "sourceAgency": "COMPANY",
-      "sourceConfidence": "trend-only",
-      "searchVolume": 500,
-      "trendScore": 8,
-      "matchedQueries": [
-        "natures own bread recall"
-      ],
-      "officialVerified": false,
-      "lastUpdated": "2026-12-17T05:50:56.035Z"
+      "lastUpdated": "2026-12-17T13:02:06.343Z"
     }
   ]
 }

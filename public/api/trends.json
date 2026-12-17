@@ -1,54 +1,24 @@
 {
-  "updatedAt": "2026-12-17T13:02:11.962Z",
-  "count": 3,
+  "updatedAt": "2026-12-17T22:03:56.999Z",
+  "count": 1,
   "trends": [
     {
-      "rank": 146,
-      "query": "daves bread recall",
+      "rank": 234,
+      "query": "dave killer bread recalled",
       "searchVolume": 1000,
       "startedAt": "",
       "endedAt": "",
-      "active": true,
+      "active": false,
       "breakdown": [
         "natures own bread recall",
-        "dave killer bread recalled"
+        "daves bread recall"
       ],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=daves+bread+recall&tz=420",
-      "increasePercentage": 75,
+      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=dave+killer+bread+recalled&tz=420",
+      "increasePercentage": 600,
       "source": "serpapi-google-trends",
-      "text": "daves bread recall natures own bread recall dave killer bread recalled",
-      "trendScore": 27,
-      "detectedAt": "2026-12-17T13:02:06.343Z"
-    },
-    {
-      "rank": 168,
-      "query": "apple iphone settlement claim",
-      "searchVolume": 5000,
-      "startedAt": "",
-      "endedAt": "",
-      "active": false,
-      "breakdown": [],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+iphone+settlement+claim&tz=420",
-      "increasePercentage": 300,
-      "source": "serpapi-google-trends",
-      "text": "apple iphone settlement claim",
-      "trendScore": 16,
-      "detectedAt": "2026-12-17T13:02:06.343Z"
-    },
-    {
-      "rank": 224,
-      "query": "walmart canned peaches recall",
-      "searchVolume": 5000,
-      "startedAt": "",
-      "endedAt": "",
-      "active": false,
-      "breakdown": [],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=walmart+canned+peaches+recall&tz=420",
-      "increasePercentage": 500,
-      "source": "serpapi-google-trends",
-      "text": "walmart canned peaches recall",
-      "trendScore": 8,
-      "detectedAt": "2026-12-17T13:02:06.343Z"
+      "text": "dave killer bread recalled natures own bread recall daves bread recall",
+      "trendScore": 12,
+      "detectedAt": "2026-12-17T22:03:46.484Z"
     }
   ]
 }

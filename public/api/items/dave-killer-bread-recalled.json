@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-17T13:02:11.962Z",
+  "updatedAt": "2026-12-17T22:03:56.999Z",
   "item": {
-    "id": "daves-bread-recall",
-    "slug": "daves-bread-recall",
-    "title": "Daves Bread Recall: Consumer Alert Monitoring",
+    "id": "dave-killer-bread-recalled",
+    "slug": "dave-killer-bread-recalled",
+    "title": "Dave Killer Bread Recalled: Consumer Alert Monitoring",
     "type": "recall",
     "status": "monitoring",
     "company": "",
     "brand": "",
-    "product": "daves bread recall",
+    "product": "dave killer bread recalled",
     "category": "Recall monitoring",
     "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
     "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
@@ -18,18 +18,18 @@
     "officialClaimUrl": "",
     "officialSourceUrl": "",
     "thirdPartySourceUrl": "",
-    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=daves+bread+recall&tz=420",
+    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=dave+killer+bread+recalled&tz=420",
     "sourceAgency": "COMPANY",
     "sourceConfidence": "trend-only",
     "searchVolume": 1000,
-    "trendScore": 27,
+    "trendScore": 12,
     "matchedQueries": [
-      "daves bread recall",
+      "dave killer bread recalled",
       "natures own bread recall",
-      "dave killer bread recalled"
+      "daves bread recall"
     ],
     "officialVerified": false,
-    "lastUpdated": "2026-12-17T13:02:06.343Z",
-    "url": "https://simon622.shop/item/daves-bread-recall/"
+    "lastUpdated": "2026-12-17T22:03:46.484Z",
+    "url": "https://simon622.shop/item/dave-killer-bread-recalled/"
   }
 }

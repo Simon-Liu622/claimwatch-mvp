@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-18T12:43:45.316Z",
+  "updatedAt": "2026-12-18T21:58:24.595Z",
   "count": 1,
   "items": [
     {
-      "id": "khloe-kardashian-brand-employee-lawsuit",
-      "slug": "khloe-kardashian-brand-employee-lawsuit",
-      "title": "Khloé Kardashian Brand Employee Lawsuit: Consumer Alert Monitoring",
-      "type": "lawsuit",
+      "id": "iphone-settlement",
+      "slug": "iphone-settlement",
+      "title": "Iphone Settlement: Consumer Alert Monitoring",
+      "type": "settlement",
       "status": "monitoring",
       "company": "",
       "brand": "",
-      "product": "khloé kardashian brand employee lawsuit",
+      "product": "iphone settlement",
       "category": "Consumer monitoring",
       "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
       "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
@@ -20,17 +20,18 @@
       "officialClaimUrl": "",
       "officialSourceUrl": "",
       "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=khlo%C3%A9+kardashian+brand+employee+lawsuit&tz=420",
-      "sourceAgency": "COMPANY",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=iphone+settlement&tz=420",
+      "sourceAgency": "COURT",
       "sourceConfidence": "trend-only",
-      "searchVolume": 2000,
-      "trendScore": 10,
+      "searchVolume": 1000,
+      "trendScore": 20,
       "matchedQueries": [
-        "khloé kardashian brand employee lawsuit",
-        "khloé kardashian"
+        "iphone settlement",
+        "apple settlement claim",
+        "apple settlement"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-18T12:43:41.136Z"
+      "lastUpdated": "2026-12-18T21:58:13.140Z"
     }
   ]
 }

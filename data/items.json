@@ -361,7 +361,7 @@
     "officialVerified": true,
     "officialRecordId": "23V782000",
     "recallInitiationDate": "21/11/2023",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-24v763000",
@@ -387,7 +387,7 @@
     "officialVerified": true,
     "officialRecordId": "24V763000",
     "recallInitiationDate": "15/10/2024",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-24v859000",
@@ -413,7 +413,7 @@
     "officialVerified": true,
     "officialRecordId": "24V859000",
     "recallInitiationDate": "15/11/2024",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "becton-dickinson-and-company-bd-spinal-tray-with-bd-whitacre-needle-22-g-x-3-5-in-lidocain",
@@ -647,7 +647,7 @@
     "officialVerified": true,
     "officialRecordId": "27082",
     "recallInitiationDate": "2026-11-12T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27116",
@@ -673,7 +673,7 @@
     "officialVerified": true,
     "officialRecordId": "27116",
     "recallInitiationDate": "2026-12-03T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27045",
@@ -879,7 +879,7 @@
     "officialVerified": true,
     "officialRecordId": "25V164000",
     "recallInitiationDate": "14/03/2025",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-25v315000",
@@ -905,7 +905,7 @@
     "officialVerified": true,
     "officialRecordId": "25V315000",
     "recallInitiationDate": "09/05/2025",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-24v142000",
@@ -1243,7 +1243,7 @@
     "officialVerified": true,
     "officialRecordId": "24V128000",
     "recallInitiationDate": "22/02/2024",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "fsis-fsis-issues-public-health-alert-for-various-meat-and-poultry-products-containing-fda-",
@@ -2168,6 +2168,37 @@
     "lastUpdated": "2026-05-27T20:29:01.709Z"
   },
   {
+    "id": "iphone-settlement",
+    "slug": "iphone-settlement",
+    "title": "Iphone Settlement: Consumer Alert Monitoring",
+    "type": "settlement",
+    "status": "monitoring",
+    "company": "",
+    "brand": "",
+    "product": "iphone settlement",
+    "category": "Consumer monitoring",
+    "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
+    "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
+    "remedy": "No consumer action is recommended until an official source is attached.",
+    "payoutAmount": "Not verified",
+    "deadline": null,
+    "officialClaimUrl": "",
+    "officialSourceUrl": "",
+    "thirdPartySourceUrl": "",
+    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=iphone+settlement&tz=420",
+    "sourceAgency": "COURT",
+    "sourceConfidence": "trend-only",
+    "searchVolume": 1000,
+    "trendScore": 20,
+    "matchedQueries": [
+      "iphone settlement",
+      "apple settlement claim",
+      "apple settlement"
+    ],
+    "officialVerified": false,
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
+  },
+  {
     "id": "country-creek-llc-country-creek-acres-alfalfa-sprout-seeds-packed-in-a-clear-and-silver-po",
     "slug": "country-creek-llc-country-creek-acres-alfalfa-sprout-seeds-packed-in-a-clear-and-silver-po",
     "title": "Country Creek LLC: Country Creek Acres Alfalfa Sprout Seeds packed in a clear and silver poly bag, 16 oz, with a white adhesive label and green, yellow and blu Recall",
@@ -2321,7 +2352,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0259-2027",
     "recallInitiationDate": "20261103",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-26693",
@@ -2373,7 +2404,7 @@
     "officialVerified": true,
     "officialRecordId": "27099",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "the-coffee-connexion-co-inc-alfredo-sauce-3-lb-7-oz-packaged-in-a-sealed-poly-bag-and-pack",
@@ -2400,36 +2431,6 @@
     "officialRecordId": "H-0909-2026",
     "recallInitiationDate": "20260506",
     "lastUpdated": "2026-06-22T21:13:18.559Z"
-  },
-  {
-    "id": "khloe-kardashian-brand-employee-lawsuit",
-    "slug": "khloe-kardashian-brand-employee-lawsuit",
-    "title": "Khloé Kardashian Brand Employee Lawsuit: Consumer Alert Monitoring",
-    "type": "lawsuit",
-    "status": "monitoring",
-    "company": "",
-    "brand": "",
-    "product": "khloé kardashian brand employee lawsuit",
-    "category": "Consumer monitoring",
-    "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
-    "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
-    "remedy": "No consumer action is recommended until an official source is attached.",
-    "payoutAmount": "Not verified",
-    "deadline": null,
-    "officialClaimUrl": "",
-    "officialSourceUrl": "",
-    "thirdPartySourceUrl": "",
-    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=khlo%C3%A9+kardashian+brand+employee+lawsuit&tz=420",
-    "sourceAgency": "COMPANY",
-    "sourceConfidence": "trend-only",
-    "searchVolume": 2000,
-    "trendScore": 10,
-    "matchedQueries": [
-      "khloé kardashian brand employee lawsuit",
-      "khloé kardashian"
-    ],
-    "officialVerified": false,
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
   },
   {
     "id": "cpsc-27067",
@@ -3159,7 +3160,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "consumer-sentinel-network",
@@ -3183,7 +3184,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "ftc-refund-programs",
@@ -3207,7 +3208,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "sign-up-for-consumer-alerts",
@@ -3231,7 +3232,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "find-refund-cases",
@@ -3255,7 +3256,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "consumer-advice",
@@ -3279,7 +3280,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "visit-militaryconsumer-gov",
@@ -3303,7 +3304,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "visit-consumer-gov",
@@ -3327,7 +3328,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "ftc-refunds-to-consumers",
@@ -3351,7 +3352,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "military-consumer",
@@ -3375,7 +3376,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "consumer-gov",
@@ -3399,7 +3400,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "data-on-refunds-to-consumers",
@@ -3423,7 +3424,7 @@
     "trendScore": 0,
     "matchedQueries": [],
     "officialVerified": true,
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-24v329000",
@@ -3449,7 +3450,7 @@
     "officialVerified": true,
     "officialRecordId": "24V329000",
     "recallInitiationDate": "10/05/2024",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-24v486000",
@@ -3475,7 +3476,7 @@
     "officialVerified": true,
     "officialRecordId": "24V486000",
     "recallInitiationDate": "28/06/2024",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-24v851000",
@@ -3501,7 +3502,7 @@
     "officialVerified": true,
     "officialRecordId": "24V851000",
     "recallInitiationDate": "20/12/2024",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-24v852000",
@@ -3527,7 +3528,7 @@
     "officialVerified": true,
     "officialRecordId": "24V852000",
     "recallInitiationDate": "08/11/2024",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-25v022000",
@@ -3553,7 +3554,7 @@
     "officialVerified": true,
     "officialRecordId": "25V022000",
     "recallInitiationDate": "17/01/2025",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-25v198000",
@@ -3579,7 +3580,7 @@
     "officialVerified": true,
     "officialRecordId": "25V198000",
     "recallInitiationDate": "28/03/2025",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-25v512000",
@@ -3605,7 +3606,7 @@
     "officialVerified": true,
     "officialRecordId": "25V512000",
     "recallInitiationDate": "08/08/2025",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-26v104000",
@@ -3631,7 +3632,7 @@
     "officialVerified": true,
     "officialRecordId": "26V104000",
     "recallInitiationDate": "21/02/2026",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-26v578000",
@@ -3657,7 +3658,7 @@
     "officialVerified": true,
     "officialRecordId": "26V578000",
     "recallInitiationDate": "09/09/2026",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-24v284000",
@@ -3683,7 +3684,7 @@
     "officialVerified": true,
     "officialRecordId": "24V284000",
     "recallInitiationDate": "19/04/2024",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-24v554000",
@@ -3709,7 +3710,7 @@
     "officialVerified": true,
     "officialRecordId": "24V554000",
     "recallInitiationDate": "24/07/2024",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-24v935000",
@@ -3735,7 +3736,7 @@
     "officialVerified": true,
     "officialRecordId": "24V935000",
     "recallInitiationDate": "17/12/2024",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-25v002000",
@@ -3761,7 +3762,7 @@
     "officialVerified": true,
     "officialRecordId": "25V002000",
     "recallInitiationDate": "07/01/2025",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "nhtsa-26v445000",
@@ -3787,7 +3788,7 @@
     "officialVerified": true,
     "officialRecordId": "26V445000",
     "recallInitiationDate": "07/07/2026",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "advanced-cosmetic-research-laboratories-inc-shield-labs-body-acne-wash-benzoyl-peroxide10-",
@@ -3813,7 +3814,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0184-2027",
     "recallInitiationDate": "20261023",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "teva-pharmaceuticals-usa-inc-dasatinib-tablets-100-mg-30-tablets-per-bottle-rx-only-manufa",
@@ -3839,7 +3840,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0193-2027",
     "recallInitiationDate": "20261103",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "unichem-pharmaceuticals-usa-inc-amiodarone-hydrochloride-tablets-usp-200-mg-60-tablets-per",
@@ -3865,7 +3866,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0183-2027",
     "recallInitiationDate": "20261030",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "sun-pharmaceutical-industries-inc-sumatriptan-and-naproxen-sodium-tablets-85mg-500mg-9-cou",
@@ -3891,7 +3892,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0187-2027",
     "recallInitiationDate": "20261027",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "leesar-inc-succinylcholine-chloride-120-mg-6ml-20-mg-ml-10-ml-syringe-rx-only-injection-fo",
@@ -3917,7 +3918,7 @@
     "officialVerified": true,
     "officialRecordId": "99984",
     "recallInitiationDate": "20260923",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "american-regent-inc-cyanocobalamin-injection-usp-1-000-mcg-ml-1-ml-in-a-2ml-multiple-dose-",
@@ -3943,7 +3944,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0190-2027",
     "recallInitiationDate": "20261103",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "km-pharmaceutical-co-ltd-foamgle-mouthwash-super-mint-allantoin-0-05-50-ml-1-69-fl-oz-per-",
@@ -3969,7 +3970,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0188-2027",
     "recallInitiationDate": "20261110",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "b-braun-medical-inc-sterile-water-for-injection-usp-2000-ml-2l-bag-b-braun-medical-inc-bet",
@@ -3995,7 +3996,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0191-2027",
     "recallInitiationDate": "20261110",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "natural-food-ingredients-inc-organic-fine-date-powder-bulk-packaging-generic-brown-cardboa",
@@ -4021,7 +4022,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0232-2027",
     "recallInitiationDate": "20261010",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "ana-salazar-modela-tu-cuerpo-lipofit-extreme-fat-burner-2-0-60-tablets-per-box-label-direc",
@@ -4047,7 +4048,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0228-2027",
     "recallInitiationDate": "20260827",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "salazar-tortilleria-llc-tortilleria-salazar-flour-tortillas-ready-to-eat-flour-tortillas-f",
@@ -4073,7 +4074,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0231-2027",
     "recallInitiationDate": "20261031",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "republic-of-tea-the-republic-of-tea-decaf-comfort-and-joy-holiday-spice-blend-net-weight-2",
@@ -4099,7 +4100,7 @@
     "officialVerified": true,
     "officialRecordId": "100384",
     "recallInitiationDate": "20261116",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "once-upon-a-farm-pbc-once-upon-a-farm-tractor-wheels-strawberry-pumpkin-and-beet-5-bars-10",
@@ -4125,7 +4126,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0250-2027",
     "recallInitiationDate": "20261030",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "once-upon-a-farm-pbc-once-upon-a-farm-tractor-wheels-strawberry-pumpkin-and-beet-10-bars-a",
@@ -4151,7 +4152,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0254-2027",
     "recallInitiationDate": "20261030",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "ethel-s-bakery-llc-ethel-s-baking-company-pecan-dandy-dessert-bars-6oz",
@@ -4177,7 +4178,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0237-2027",
     "recallInitiationDate": "20261113",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "once-upon-a-farm-pbc-once-upon-a-farm-tractor-wheels-apple-sweet-potato-and-spinach-5-bars",
@@ -4203,7 +4204,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0251-2027",
     "recallInitiationDate": "20261030",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "once-upon-a-farm-pbc-once-upon-a-farm-organic-baby-and-toddler-ultimate-snack-sampler-15-p",
@@ -4229,7 +4230,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0257-2027",
     "recallInitiationDate": "20261030",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "aldi-inc-priano-protein-carbonara-tortelloni-9-oz-plastic-unit-gtin-4069366427872",
@@ -4255,7 +4256,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0260-2027",
     "recallInitiationDate": "20261113",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "gear-isle-ilum-sex-chocolate",
@@ -4281,7 +4282,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0226-2027",
     "recallInitiationDate": "20260319",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "once-upon-a-farm-pbc-once-upon-a-farm-organic-baby-and-toddler-snack-sampler-9-piece-3-tra",
@@ -4307,7 +4308,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0255-2027",
     "recallInitiationDate": "20261030",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "once-upon-a-farm-pbc-once-upon-a-farm-tractor-wheels-banana-pumpkin-and-cauliflower-5-bars",
@@ -4333,7 +4334,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0252-2027",
     "recallInitiationDate": "20261030",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "once-upon-a-farm-pbc-once-upon-a-farm-organic-baby-and-toddler-snack-sampler-12-piece-3-tr",
@@ -4359,7 +4360,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0256-2027",
     "recallInitiationDate": "20261030",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "aldi-inc-priano-protein-herb-and-cheese-tortelloni-9-oz-plastic-unit-gtin-4069366428190",
@@ -4385,7 +4386,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0261-2027",
     "recallInitiationDate": "20261113",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "breckenridge-pharmaceutical-inc-propranolol-hydrochloride-60-mg-extended-release-capsules-",
@@ -4411,7 +4412,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0194-2027",
     "recallInitiationDate": "20261116",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "american-health-packaging-oxycodone-hydrochloride-tablets-usp-5-mg-100-tablets-per-carton-",
@@ -4437,7 +4438,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0195-2027",
     "recallInitiationDate": "20261116",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "eugia-us-llc-vancomycin-hydrochloride-for-injection-usp-1-25-g-per-vial-30-ml-vials-packag",
@@ -4463,7 +4464,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0200-2027",
     "recallInitiationDate": "20261102",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27088",
@@ -4489,7 +4490,7 @@
     "officialVerified": true,
     "officialRecordId": "27088",
     "recallInitiationDate": "2026-11-12T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27087",
@@ -4515,7 +4516,7 @@
     "officialVerified": true,
     "officialRecordId": "27087",
     "recallInitiationDate": "2026-11-12T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27086",
@@ -4541,7 +4542,7 @@
     "officialVerified": true,
     "officialRecordId": "27086",
     "recallInitiationDate": "2026-11-12T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27085",
@@ -4567,7 +4568,7 @@
     "officialVerified": true,
     "officialRecordId": "27085",
     "recallInitiationDate": "2026-11-12T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27096",
@@ -4593,7 +4594,7 @@
     "officialVerified": true,
     "officialRecordId": "27096",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27098",
@@ -4619,7 +4620,7 @@
     "officialVerified": true,
     "officialRecordId": "27098",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27093",
@@ -4645,7 +4646,7 @@
     "officialVerified": true,
     "officialRecordId": "27093",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27090",
@@ -4671,7 +4672,7 @@
     "officialVerified": true,
     "officialRecordId": "27090",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27092",
@@ -4697,7 +4698,7 @@
     "officialVerified": true,
     "officialRecordId": "27092",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27097",
@@ -4723,7 +4724,7 @@
     "officialVerified": true,
     "officialRecordId": "27097",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27094",
@@ -4749,7 +4750,7 @@
     "officialVerified": true,
     "officialRecordId": "27094",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27091",
@@ -4775,7 +4776,7 @@
     "officialVerified": true,
     "officialRecordId": "27091",
     "recallInitiationDate": "2026-11-19T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27104",
@@ -4801,7 +4802,7 @@
     "officialVerified": true,
     "officialRecordId": "27104",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27103",
@@ -4827,7 +4828,7 @@
     "officialVerified": true,
     "officialRecordId": "27103",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27101",
@@ -4853,7 +4854,7 @@
     "officialVerified": true,
     "officialRecordId": "27101",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27106",
@@ -4879,7 +4880,7 @@
     "officialVerified": true,
     "officialRecordId": "27106",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27105",
@@ -4905,7 +4906,7 @@
     "officialVerified": true,
     "officialRecordId": "27105",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27109",
@@ -4931,7 +4932,7 @@
     "officialVerified": true,
     "officialRecordId": "27109",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27107",
@@ -4957,7 +4958,7 @@
     "officialVerified": true,
     "officialRecordId": "27107",
     "recallInitiationDate": "2026-11-25T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27112",
@@ -4983,7 +4984,7 @@
     "officialVerified": true,
     "officialRecordId": "27112",
     "recallInitiationDate": "2026-12-03T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27117",
@@ -5009,7 +5010,7 @@
     "officialVerified": true,
     "officialRecordId": "27117",
     "recallInitiationDate": "2026-12-03T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27115",
@@ -5035,7 +5036,7 @@
     "officialVerified": true,
     "officialRecordId": "27115",
     "recallInitiationDate": "2026-12-03T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27102",
@@ -5061,7 +5062,7 @@
     "officialVerified": true,
     "officialRecordId": "27102",
     "recallInitiationDate": "2026-12-03T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27113",
@@ -5087,7 +5088,7 @@
     "officialVerified": true,
     "officialRecordId": "27113",
     "recallInitiationDate": "2026-12-03T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27131",
@@ -5113,7 +5114,7 @@
     "officialVerified": true,
     "officialRecordId": "27131",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27123",
@@ -5139,7 +5140,7 @@
     "officialVerified": true,
     "officialRecordId": "27123",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27135",
@@ -5165,7 +5166,7 @@
     "officialVerified": true,
     "officialRecordId": "27135",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27122",
@@ -5191,7 +5192,7 @@
     "officialVerified": true,
     "officialRecordId": "27122",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27125",
@@ -5217,7 +5218,7 @@
     "officialVerified": true,
     "officialRecordId": "27125",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27134",
@@ -5243,7 +5244,7 @@
     "officialVerified": true,
     "officialRecordId": "27134",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27133",
@@ -5269,7 +5270,7 @@
     "officialVerified": true,
     "officialRecordId": "27133",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27127",
@@ -5295,7 +5296,7 @@
     "officialVerified": true,
     "officialRecordId": "27127",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27130",
@@ -5321,7 +5322,7 @@
     "officialVerified": true,
     "officialRecordId": "27130",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27129",
@@ -5347,7 +5348,7 @@
     "officialVerified": true,
     "officialRecordId": "27129",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27121",
@@ -5373,7 +5374,7 @@
     "officialVerified": true,
     "officialRecordId": "27121",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27124",
@@ -5399,7 +5400,7 @@
     "officialVerified": true,
     "officialRecordId": "27124",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27132",
@@ -5425,7 +5426,7 @@
     "officialVerified": true,
     "officialRecordId": "27132",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27128",
@@ -5451,7 +5452,7 @@
     "officialVerified": true,
     "officialRecordId": "27128",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27126",
@@ -5477,7 +5478,7 @@
     "officialVerified": true,
     "officialRecordId": "27126",
     "recallInitiationDate": "2026-12-10T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "the-h-t-hackney-company-fresh-location-edible-peanut-butter-cookie-dough-bites-4-75-oz-cup",
@@ -5503,7 +5504,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0239-2027",
     "recallInitiationDate": "20261117",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "sk-food-group-aroma-joe-s-sausage-cheddar-sausage-egg-and-cheddar-cheese-on-buttermilk-bis",
@@ -5529,7 +5530,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0247-2027",
     "recallInitiationDate": "20261111",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "van-lang-enterprises-inc-van-lang-foods-bacon-egg-and-cheese-biscuit-sandwich-4-5-oz-item-",
@@ -5555,7 +5556,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0249-2027",
     "recallInitiationDate": "20261118",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "simplot-global-food-llc-simplot-simple-goodness-whole-edamame-frozen-net-wt-40-oz-2-5-lb-1",
@@ -5581,7 +5582,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0242-2027",
     "recallInitiationDate": "20261113",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "family-farmstead-dairy-llc-a-family-farmstead-brand-raw-cheddar-mild-aged-3-months-a2-a2-e",
@@ -5607,7 +5608,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0262-2027",
     "recallInitiationDate": "20261110",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "advanced-nutritional-supplements-llc-united-nutra-superior-formulations-pre-formance-black",
@@ -5633,7 +5634,7 @@
     "officialVerified": true,
     "officialRecordId": "N/A",
     "recallInitiationDate": "20261124",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "armanino-foods-of-distinction-inc-roasted-garlic-pesto-plastic-lid-primary-packaging-arman",
@@ -5659,7 +5660,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0248-2027",
     "recallInitiationDate": "20261106",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "buddy-s-kitchen-inc-sausage-egg-and-cheese-biscuit-item-97007-24-6-25-oz-portions-net-wt-9",
@@ -5685,7 +5686,7 @@
     "officialVerified": true,
     "officialRecordId": "H-0246-2027",
     "recallInitiationDate": "20261111",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "evaric-pharmaceuticals-inc-pantoprazole-sodium-delayed-release-tablets-usp-40-mg-1000-coun",
@@ -5711,7 +5712,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0197-2027",
     "recallInitiationDate": "20261027",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "glenmark-pharmaceuticals-inc-phytonadione-injectable-emulsion-usp-10-mg-ml-25-x-1-single-d",
@@ -5737,7 +5738,7 @@
     "officialVerified": true,
     "officialRecordId": "N/A",
     "recallInitiationDate": "20261113",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "game-changer-products-llc-10-day-forecast-3200mg-per-capsule-dietary-supplement-packaged-i",
@@ -5763,7 +5764,7 @@
     "officialVerified": true,
     "officialRecordId": "D-0196-2027",
     "recallInitiationDate": "20261110",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "rayner-intraocular-lenses-limited-generic-name-rayone-spheric-generic-name-rayone-spheric-",
@@ -5789,7 +5790,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0581-2027",
     "recallInitiationDate": "20261012",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "compact-medical-inc-butterflybvm-single-use-bag-valve-mask-resuscitator-correction-continu",
@@ -5815,7 +5816,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0529-2027",
     "recallInitiationDate": "20260926",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "biofire-diagnostics-llc-biofire-blood-culture-identification-2-bcid2-panel-30-pack-ref-rfi",
@@ -5841,7 +5842,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0583-2027",
     "recallInitiationDate": "20261026",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "rayner-intraocular-lenses-limited-generic-name-rayone-emv-generic-name-rayone-emv-model-ca",
@@ -5867,7 +5868,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0582-2027",
     "recallInitiationDate": "20261012",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "avid-medical-inc-general-pack-model-catalog-number-vamh009-05-software-version-no-product-",
@@ -5893,7 +5894,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0569-2027",
     "recallInitiationDate": "20261022",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "datascope-corp-cardiosave-rescue-iabp-product-code-0998-00-0800-83",
@@ -5919,7 +5920,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0497-2027",
     "recallInitiationDate": "20261102",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "aerogen-ltd-aerogen-cnts-60-ml-syringe-pouched-pack-of-5-nebulizer-direct-patient-interfac",
@@ -5945,7 +5946,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0593-2027",
     "recallInitiationDate": "20261030",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "compact-medical-inc-butterflybvm-single-use-bag-valve-mask-resuscitator-removal-stop-use-a",
@@ -5971,7 +5972,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0528-2027",
     "recallInitiationDate": "20260926",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "avid-medical-inc-extremity-pack-model-catalog-number-mmok009-04-software-version-n-a-produ",
@@ -5997,7 +5998,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0568-2027",
     "recallInitiationDate": "20261022",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "beaver-visitec-international-inc-beaver-mini-blade-ref-beaver6900",
@@ -6023,7 +6024,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0588-2027",
     "recallInitiationDate": "20261102",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "beaver-visitec-international-inc-beaver-mini-blade-rounded-tip-sharp-on-one-side-ref-36482",
@@ -6049,7 +6050,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0585-2027",
     "recallInitiationDate": "20261102",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "rayner-intraocular-lenses-limited-generic-name-rayone-aspheric-generic-name-rayone-aspheri",
@@ -6075,7 +6076,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0580-2027",
     "recallInitiationDate": "20261012",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "beaver-visitec-international-inc-beaver-lamellar-blade-sharp-all-around-ref-beaver6700",
@@ -6101,7 +6102,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0586-2027",
     "recallInitiationDate": "20261102",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "abbott-laboratories-glp-centrifuge-module-for-use-with-glp-systems-track-list-numbers-06q0",
@@ -6127,7 +6128,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0570-2027",
     "recallInitiationDate": "20261021",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "medshape-inc-generic-name-ef1-generic-name-wire-2-0-x-450mm-olive-drill-tip-model-catalog-",
@@ -6153,7 +6154,7 @@
     "officialVerified": true,
     "officialRecordId": "Z-0591-2027",
     "recallInitiationDate": "20261103",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27137",
@@ -6179,7 +6180,7 @@
     "officialVerified": true,
     "officialRecordId": "27137",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27138",
@@ -6205,7 +6206,7 @@
     "officialVerified": true,
     "officialRecordId": "27138",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27140",
@@ -6231,7 +6232,7 @@
     "officialVerified": true,
     "officialRecordId": "27140",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27139",
@@ -6257,7 +6258,7 @@
     "officialVerified": true,
     "officialRecordId": "27139",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27141",
@@ -6283,7 +6284,7 @@
     "officialVerified": true,
     "officialRecordId": "27141",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27153",
@@ -6309,7 +6310,7 @@
     "officialVerified": true,
     "officialRecordId": "27153",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27142",
@@ -6335,7 +6336,7 @@
     "officialVerified": true,
     "officialRecordId": "27142",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27143",
@@ -6361,7 +6362,7 @@
     "officialVerified": true,
     "officialRecordId": "27143",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27144",
@@ -6387,7 +6388,7 @@
     "officialVerified": true,
     "officialRecordId": "27144",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27152",
@@ -6413,7 +6414,7 @@
     "officialVerified": true,
     "officialRecordId": "27152",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27145",
@@ -6439,7 +6440,7 @@
     "officialVerified": true,
     "officialRecordId": "27145",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27146",
@@ -6465,7 +6466,7 @@
     "officialVerified": true,
     "officialRecordId": "27146",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27147",
@@ -6491,7 +6492,7 @@
     "officialVerified": true,
     "officialRecordId": "27147",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27154",
@@ -6517,7 +6518,7 @@
     "officialVerified": true,
     "officialRecordId": "27154",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27148",
@@ -6543,7 +6544,7 @@
     "officialVerified": true,
     "officialRecordId": "27148",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27149",
@@ -6569,7 +6570,7 @@
     "officialVerified": true,
     "officialRecordId": "27149",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27150",
@@ -6595,7 +6596,7 @@
     "officialVerified": true,
     "officialRecordId": "27150",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "cpsc-27151",
@@ -6621,7 +6622,31 @@
     "officialVerified": true,
     "officialRecordId": "27151",
     "recallInitiationDate": "2026-12-17T00:00:00",
-    "lastUpdated": "2026-12-18T12:43:41.136Z"
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
+  },
+  {
+    "id": "how-the-ftc-provides-refunds",
+    "slug": "how-the-ftc-provides-refunds",
+    "title": "How the FTC Provides Refunds",
+    "type": "refund",
+    "status": "monitoring",
+    "company": "",
+    "brand": "",
+    "product": "FTC refund program",
+    "category": "FTC refunds",
+    "summary": "FTC refund or consumer payment program: How the FTC Provides Refunds.",
+    "affectedPeople": "Consumers covered by the FTC refund program.",
+    "remedy": "Refund or payment if eligible under official FTC terms.",
+    "payoutAmount": "Varies",
+    "deadline": null,
+    "officialClaimUrl": "https://www.ftc.gov/enforcement/ftc-refund-programs/how-ftc-provides-refunds",
+    "officialSourceUrl": "https://www.ftc.gov/enforcement/ftc-refund-programs/how-ftc-provides-refunds",
+    "sourceAgency": "FTC",
+    "searchVolume": "",
+    "trendScore": 0,
+    "matchedQueries": [],
+    "officialVerified": true,
+    "lastUpdated": "2026-12-18T21:58:13.140Z"
   },
   {
     "id": "ftc-announces-claims-process-for-companies-harmed-by-accessibe-s-deceptive-promises-about-",
@@ -6646,30 +6671,6 @@
     "matchedQueries": [],
     "officialVerified": true,
     "lastUpdated": "2026-12-18T12:43:41.136Z"
-  },
-  {
-    "id": "how-the-ftc-provides-refunds",
-    "slug": "how-the-ftc-provides-refunds",
-    "title": "How the FTC Provides Refunds",
-    "type": "refund",
-    "status": "monitoring",
-    "company": "",
-    "brand": "",
-    "product": "FTC refund program",
-    "category": "FTC refunds",
-    "summary": "FTC refund or consumer payment program: How the FTC Provides Refunds.",
-    "affectedPeople": "Consumers covered by the FTC refund program.",
-    "remedy": "Refund or payment if eligible under official FTC terms.",
-    "payoutAmount": "Varies",
-    "deadline": null,
-    "officialClaimUrl": "https://www.ftc.gov/enforcement/ftc-refund-programs/how-ftc-provides-refunds",
-    "officialSourceUrl": "https://www.ftc.gov/enforcement/ftc-refund-programs/how-ftc-provides-refunds",
-    "sourceAgency": "FTC",
-    "searchVolume": "",
-    "trendScore": 0,
-    "matchedQueries": [],
-    "officialVerified": true,
-    "lastUpdated": "2026-12-17T22:03:46.484Z"
   },
   {
     "id": "cpsc-27054",

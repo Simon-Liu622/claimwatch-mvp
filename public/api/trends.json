@@ -1,23 +1,24 @@
 {
-  "updatedAt": "2026-12-18T12:43:45.316Z",
+  "updatedAt": "2026-12-18T21:58:24.595Z",
   "count": 1,
   "trends": [
     {
-      "rank": 226,
-      "query": "khloé kardashian brand employee lawsuit",
-      "searchVolume": 2000,
+      "rank": 271,
+      "query": "iphone settlement",
+      "searchVolume": 1000,
       "startedAt": "",
       "endedAt": "",
       "active": false,
       "breakdown": [
-        "khloé kardashian"
+        "apple settlement claim",
+        "apple settlement"
       ],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=khlo%C3%A9+kardashian+brand+employee+lawsuit&tz=420",
-      "increasePercentage": 100,
+      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=iphone+settlement&tz=420",
+      "increasePercentage": 50,
       "source": "serpapi-google-trends",
-      "text": "khloé kardashian brand employee lawsuit khloé kardashian",
-      "trendScore": 10,
-      "detectedAt": "2026-12-18T12:43:41.136Z"
+      "text": "iphone settlement apple settlement claim apple settlement",
+      "trendScore": 20,
+      "detectedAt": "2026-12-18T21:58:13.140Z"
     }
   ]
 }

@@ -1,20 +1,19 @@
 [
   {
-    "rank": 234,
-    "query": "dave killer bread recalled",
-    "searchVolume": 1000,
+    "rank": 212,
+    "query": "khloé kardashian brand employee lawsuit",
+    "searchVolume": 2000,
     "startedAt": "",
     "endedAt": "",
     "active": false,
     "breakdown": [
-      "natures own bread recall",
-      "daves bread recall"
+      "khloé kardashian"
     ],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=dave+killer+bread+recalled&tz=420",
-    "increasePercentage": 600,
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=khlo%C3%A9+kardashian+brand+employee+lawsuit&tz=420",
+    "increasePercentage": 100,
     "source": "serpapi-google-trends",
-    "text": "dave killer bread recalled natures own bread recall daves bread recall",
-    "trendScore": 12,
-    "detectedAt": "2026-12-17T22:03:46.484Z"
+    "text": "khloé kardashian brand employee lawsuit khloé kardashian",
+    "trendScore": 10,
+    "detectedAt": "2026-12-18T05:20:59.309Z"
   }
 ]

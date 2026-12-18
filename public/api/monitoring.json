@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17T22:03:56.999Z",
+  "updatedAt": "2026-12-18T05:21:02.566Z",
   "count": 1,
   "items": [
     {
-      "id": "dave-killer-bread-recalled",
-      "slug": "dave-killer-bread-recalled",
-      "title": "Dave Killer Bread Recalled: Consumer Alert Monitoring",
-      "type": "recall",
+      "id": "khloe-kardashian-brand-employee-lawsuit",
+      "slug": "khloe-kardashian-brand-employee-lawsuit",
+      "title": "Khloé Kardashian Brand Employee Lawsuit: Consumer Alert Monitoring",
+      "type": "lawsuit",
       "status": "monitoring",
       "company": "",
       "brand": "",
-      "product": "dave killer bread recalled",
-      "category": "Recall monitoring",
+      "product": "khloé kardashian brand employee lawsuit",
+      "category": "Consumer monitoring",
       "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
       "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
       "remedy": "No consumer action is recommended until an official source is attached.",
@@ -20,18 +20,17 @@
       "officialClaimUrl": "",
       "officialSourceUrl": "",
       "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=dave+killer+bread+recalled&tz=420",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=khlo%C3%A9+kardashian+brand+employee+lawsuit&tz=420",
       "sourceAgency": "COMPANY",
       "sourceConfidence": "trend-only",
-      "searchVolume": 1000,
-      "trendScore": 12,
+      "searchVolume": 2000,
+      "trendScore": 10,
       "matchedQueries": [
-        "dave killer bread recalled",
-        "natures own bread recall",
-        "daves bread recall"
+        "khloé kardashian brand employee lawsuit",
+        "khloé kardashian"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-17T22:03:46.484Z"
+      "lastUpdated": "2026-12-18T05:20:59.309Z"
     }
   ]
 }

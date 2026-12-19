@@ -1,38 +1,7 @@
 {
-  "updatedAt": "2026-12-19T12:04:14.063Z",
+  "updatedAt": "2026-12-19T17:02:55.374Z",
   "count": 2,
   "items": [
-    {
-      "id": "iphone-settlement",
-      "slug": "iphone-settlement",
-      "title": "Iphone Settlement: Consumer Alert Monitoring",
-      "type": "settlement",
-      "status": "monitoring",
-      "company": "",
-      "brand": "",
-      "product": "iphone settlement",
-      "category": "Consumer monitoring",
-      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
-      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
-      "remedy": "No consumer action is recommended until an official source is attached.",
-      "payoutAmount": "Not verified",
-      "deadline": null,
-      "officialClaimUrl": "",
-      "officialSourceUrl": "",
-      "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=iphone+settlement&tz=420",
-      "sourceAgency": "COURT",
-      "sourceConfidence": "trend-only",
-      "searchVolume": 5000,
-      "trendScore": 35,
-      "matchedQueries": [
-        "iphone settlement",
-        "apple settlement claim",
-        "apple settlement"
-      ],
-      "officialVerified": false,
-      "lastUpdated": "2026-12-19T12:04:11.010Z"
-    },
     {
       "id": "lawsuit",
       "slug": "lawsuit",
@@ -55,14 +24,48 @@
       "sourceAgency": "COMPANY",
       "sourceConfidence": "trend-only",
       "searchVolume": 5000,
-      "trendScore": 10,
+      "trendScore": 16,
       "matchedQueries": [
         "lawsuit",
         "police",
-        "911"
+        "911",
+        "katie phang",
+        "tulsi gabbard",
+        "huffpost",
+        "ghislaine maxwell"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-19T12:04:11.010Z"
+      "lastUpdated": "2026-12-19T17:02:52.246Z"
+    },
+    {
+      "id": "dewalt-saw-blade-recall",
+      "slug": "dewalt-saw-blade-recall",
+      "title": "Dewalt Saw Blade Recall: Consumer Alert Monitoring",
+      "type": "recall",
+      "status": "monitoring",
+      "company": "",
+      "brand": "",
+      "product": "dewalt saw blade recall",
+      "category": "Recall monitoring",
+      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
+      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
+      "remedy": "No consumer action is recommended until an official source is attached.",
+      "payoutAmount": "Not verified",
+      "deadline": null,
+      "officialClaimUrl": "",
+      "officialSourceUrl": "",
+      "thirdPartySourceUrl": "",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=dewalt+saw+blade+recall&tz=420",
+      "sourceAgency": "COMPANY",
+      "sourceConfidence": "trend-only",
+      "searchVolume": 500,
+      "trendScore": 10,
+      "matchedQueries": [
+        "dewalt saw blade recall",
+        "blade"
+      ],
+      "officialVerified": false,
+      "lastUpdated": "2026-12-19T17:02:52.246Z"
     }
   ]
 }

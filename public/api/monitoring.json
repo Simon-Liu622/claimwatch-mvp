@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:10:41.758Z",
+  "updatedAt": "2026-12-19T12:04:14.063Z",
   "count": 2,
   "items": [
     {
@@ -31,7 +31,7 @@
         "apple settlement"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-19T05:10:37.484Z"
+      "lastUpdated": "2026-12-19T12:04:11.010Z"
     },
     {
       "id": "lawsuit",
@@ -58,10 +58,11 @@
       "trendScore": 10,
       "matchedQueries": [
         "lawsuit",
-        "police"
+        "police",
+        "911"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-19T05:10:37.484Z"
+      "lastUpdated": "2026-12-19T12:04:11.010Z"
     }
   ]
 }

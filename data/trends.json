@@ -1,6 +1,6 @@
 [
   {
-    "rank": 84,
+    "rank": 50,
     "query": "iphone settlement",
     "searchVolume": 5000,
     "startedAt": "",
@@ -15,23 +15,23 @@
     "source": "serpapi-google-trends",
     "text": "iphone settlement apple settlement apple settlement claim",
     "trendScore": 35,
-    "detectedAt": "2026-12-19T05:10:37.484Z"
+    "detectedAt": "2026-12-19T12:04:11.010Z"
   },
   {
-    "rank": 161,
+    "rank": 203,
     "query": "lawsuit",
     "searchVolume": 5000,
     "startedAt": "",
     "endedAt": "",
     "active": false,
     "breakdown": [
-      "police"
+      "911"
     ],
     "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=lawsuit&tz=420",
     "increasePercentage": 500,
     "source": "serpapi-google-trends",
-    "text": "lawsuit police",
+    "text": "lawsuit 911",
     "trendScore": 10,
-    "detectedAt": "2026-12-19T05:10:37.484Z"
+    "detectedAt": "2026-12-19T12:04:11.010Z"
   }
 ]

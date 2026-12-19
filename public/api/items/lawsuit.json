@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:02:55.374Z",
+  "updatedAt": "2026-12-19T21:17:02.312Z",
   "item": {
     "id": "lawsuit",
     "slug": "lawsuit",
@@ -22,7 +22,7 @@
     "sourceAgency": "COMPANY",
     "sourceConfidence": "trend-only",
     "searchVolume": 5000,
-    "trendScore": 16,
+    "trendScore": 12,
     "matchedQueries": [
       "lawsuit",
       "police",
@@ -30,10 +30,11 @@
       "katie phang",
       "tulsi gabbard",
       "huffpost",
-      "ghislaine maxwell"
+      "ghislaine maxwell",
+      "white"
     ],
     "officialVerified": false,
-    "lastUpdated": "2026-12-19T17:02:52.246Z",
+    "lastUpdated": "2026-12-19T21:16:54.718Z",
     "url": "https://simon622.shop/item/lawsuit/"
   }
 }

@@ -1,20 +1,37 @@
 [
   {
-    "rank": 271,
+    "rank": 84,
     "query": "iphone settlement",
-    "searchVolume": 1000,
+    "searchVolume": 5000,
+    "startedAt": "",
+    "endedAt": "",
+    "active": true,
+    "breakdown": [
+      "apple settlement",
+      "apple settlement claim"
+    ],
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=iphone+settlement&tz=420",
+    "increasePercentage": 100,
+    "source": "serpapi-google-trends",
+    "text": "iphone settlement apple settlement apple settlement claim",
+    "trendScore": 35,
+    "detectedAt": "2026-12-19T05:10:37.484Z"
+  },
+  {
+    "rank": 161,
+    "query": "lawsuit",
+    "searchVolume": 5000,
     "startedAt": "",
     "endedAt": "",
     "active": false,
     "breakdown": [
-      "apple settlement claim",
-      "apple settlement"
+      "police"
     ],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=iphone+settlement&tz=420",
-    "increasePercentage": 50,
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=lawsuit&tz=420",
+    "increasePercentage": 500,
     "source": "serpapi-google-trends",
-    "text": "iphone settlement apple settlement claim apple settlement",
-    "trendScore": 20,
-    "detectedAt": "2026-12-18T21:58:13.140Z"
+    "text": "lawsuit police",
+    "trendScore": 10,
+    "detectedAt": "2026-12-19T05:10:37.484Z"
   }
 ]

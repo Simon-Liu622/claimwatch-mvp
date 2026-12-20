@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:14:59.894Z",
+  "updatedAt": "2026-12-20T17:21:16.124Z",
   "item": {
     "id": "apple-iphone-settlement",
     "slug": "apple-iphone-settlement",
@@ -21,15 +21,17 @@
     "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+iphone+settlement&tz=420",
     "sourceAgency": "COURT",
     "sourceConfidence": "trend-only",
-    "searchVolume": 200,
-    "trendScore": 35,
+    "searchVolume": 5000,
+    "trendScore": 48,
     "matchedQueries": [
       "apple iphone settlement",
       "apple settlement claim",
-      "apple settlement"
+      "apple settlement",
+      "iphone settlement claim",
+      "apple class action lawsuit"
     ],
     "officialVerified": false,
-    "lastUpdated": "2026-12-20T12:14:41.069Z",
+    "lastUpdated": "2026-12-20T17:21:13.377Z",
     "url": "https://simon622.shop/item/apple-iphone-settlement/"
   }
 }

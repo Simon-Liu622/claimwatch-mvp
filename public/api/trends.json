@@ -1,39 +1,26 @@
 {
-  "updatedAt": "2026-12-20T12:14:59.894Z",
-  "count": 2,
+  "updatedAt": "2026-12-20T17:21:16.124Z",
+  "count": 1,
   "trends": [
     {
-      "rank": 158,
+      "rank": 48,
       "query": "apple iphone settlement",
-      "searchVolume": 200,
+      "searchVolume": 5000,
       "startedAt": "",
       "endedAt": "",
       "active": true,
       "breakdown": [
         "apple settlement claim",
-        "apple settlement"
+        "iphone settlement claim",
+        "apple settlement",
+        "apple class action lawsuit"
       ],
       "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+iphone+settlement&tz=420",
-      "increasePercentage": 100,
+      "increasePercentage": 300,
       "source": "serpapi-google-trends",
-      "text": "apple iphone settlement apple settlement claim apple settlement",
-      "trendScore": 35,
-      "detectedAt": "2026-12-20T12:14:41.069Z"
-    },
-    {
-      "rank": 579,
-      "query": "dewalt saw blade recall",
-      "searchVolume": 200,
-      "startedAt": "",
-      "endedAt": "",
-      "active": false,
-      "breakdown": [],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=dewalt+saw+blade+recall&tz=420",
-      "increasePercentage": 50,
-      "source": "serpapi-google-trends",
-      "text": "dewalt saw blade recall",
-      "trendScore": 8,
-      "detectedAt": "2026-12-20T12:14:41.069Z"
+      "text": "apple iphone settlement apple settlement claim iphone settlement claim apple settlement apple class action lawsuit",
+      "trendScore": 48,
+      "detectedAt": "2026-12-20T17:21:13.377Z"
     }
   ]
 }

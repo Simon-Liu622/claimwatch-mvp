@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T12:14:59.894Z",
-  "count": 2,
+  "updatedAt": "2026-12-20T17:21:16.124Z",
+  "count": 1,
   "items": [
     {
       "id": "apple-iphone-settlement",
@@ -23,45 +23,17 @@
       "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+iphone+settlement&tz=420",
       "sourceAgency": "COURT",
       "sourceConfidence": "trend-only",
-      "searchVolume": 200,
-      "trendScore": 35,
+      "searchVolume": 5000,
+      "trendScore": 48,
       "matchedQueries": [
         "apple iphone settlement",
         "apple settlement claim",
-        "apple settlement"
+        "apple settlement",
+        "iphone settlement claim",
+        "apple class action lawsuit"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-20T12:14:41.069Z"
-    },
-    {
-      "id": "dewalt-saw-blade-recall",
-      "slug": "dewalt-saw-blade-recall",
-      "title": "Dewalt Saw Blade Recall: Consumer Alert Monitoring",
-      "type": "recall",
-      "status": "monitoring",
-      "company": "",
-      "brand": "",
-      "product": "dewalt saw blade recall",
-      "category": "Recall monitoring",
-      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
-      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
-      "remedy": "No consumer action is recommended until an official source is attached.",
-      "payoutAmount": "Not verified",
-      "deadline": null,
-      "officialClaimUrl": "",
-      "officialSourceUrl": "",
-      "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=dewalt+saw+blade+recall&tz=420",
-      "sourceAgency": "COMPANY",
-      "sourceConfidence": "trend-only",
-      "searchVolume": 200,
-      "trendScore": 8,
-      "matchedQueries": [
-        "dewalt saw blade recall",
-        "blade"
-      ],
-      "officialVerified": false,
-      "lastUpdated": "2026-12-20T12:14:41.069Z"
+      "lastUpdated": "2026-12-20T17:21:13.377Z"
     }
   ]
 }

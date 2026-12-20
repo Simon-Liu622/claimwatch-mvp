@@ -1,37 +1,17 @@
 [
   {
-    "rank": 287,
-    "query": "lawsuit",
-    "searchVolume": 5000,
-    "startedAt": "",
-    "endedAt": "",
-    "active": false,
-    "breakdown": [
-      "white",
-      "ghislaine maxwell"
-    ],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=lawsuit&tz=420",
-    "increasePercentage": 500,
-    "source": "serpapi-google-trends",
-    "text": "lawsuit white ghislaine maxwell",
-    "trendScore": 12,
-    "detectedAt": "2026-12-19T21:16:54.718Z"
-  },
-  {
-    "rank": 457,
+    "rank": 551,
     "query": "dewalt saw blade recall",
-    "searchVolume": 500,
+    "searchVolume": 200,
     "startedAt": "",
     "endedAt": "",
     "active": false,
-    "breakdown": [
-      "blade"
-    ],
+    "breakdown": [],
     "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=dewalt+saw+blade+recall&tz=420",
     "increasePercentage": 50,
     "source": "serpapi-google-trends",
-    "text": "dewalt saw blade recall blade",
-    "trendScore": 10,
-    "detectedAt": "2026-12-19T21:16:54.718Z"
+    "text": "dewalt saw blade recall",
+    "trendScore": 8,
+    "detectedAt": "2026-12-20T04:58:32.299Z"
   }
 ]

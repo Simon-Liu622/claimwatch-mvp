@@ -1,22 +1,23 @@
 [
   {
-    "rank": 48,
-    "query": "apple iphone settlement",
-    "searchVolume": 5000,
+    "rank": 53,
+    "query": "apple settlement claim",
+    "searchVolume": 10000,
     "startedAt": "",
     "endedAt": "",
     "active": true,
     "breakdown": [
-      "apple settlement claim",
-      "iphone settlement claim",
+      "apple iphone settlement",
       "apple settlement",
+      "ai settlement",
+      "iphone settlement claim",
       "apple class action lawsuit"
     ],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+iphone+settlement&tz=420",
-    "increasePercentage": 300,
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+settlement+claim&tz=420",
+    "increasePercentage": 75,
     "source": "serpapi-google-trends",
-    "text": "apple iphone settlement apple settlement claim iphone settlement claim apple settlement apple class action lawsuit",
-    "trendScore": 48,
-    "detectedAt": "2026-12-20T17:21:13.377Z"
+    "text": "apple settlement claim apple iphone settlement apple settlement ai settlement iphone settlement claim apple class action lawsuit",
+    "trendScore": 50,
+    "detectedAt": "2026-12-20T21:35:49.791Z"
   }
 ]

@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T17:21:16.124Z",
+  "updatedAt": "2026-12-20T21:35:53.187Z",
   "count": 1,
   "items": [
     {
-      "id": "apple-iphone-settlement",
-      "slug": "apple-iphone-settlement",
-      "title": "Apple Iphone Settlement: Consumer Alert Monitoring",
+      "id": "apple-settlement-claim",
+      "slug": "apple-settlement-claim",
+      "title": "Apple Settlement Claim: Consumer Alert Monitoring",
       "type": "settlement",
       "status": "monitoring",
       "company": "",
       "brand": "",
-      "product": "apple iphone settlement",
+      "product": "apple settlement claim",
       "category": "Consumer monitoring",
       "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
       "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
@@ -20,20 +20,21 @@
       "officialClaimUrl": "",
       "officialSourceUrl": "",
       "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+iphone+settlement&tz=420",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+settlement+claim&tz=420",
       "sourceAgency": "COURT",
       "sourceConfidence": "trend-only",
-      "searchVolume": 5000,
-      "trendScore": 48,
+      "searchVolume": 10000,
+      "trendScore": 50,
       "matchedQueries": [
-        "apple iphone settlement",
         "apple settlement claim",
+        "apple iphone settlement",
         "apple settlement",
+        "ai settlement",
         "iphone settlement claim",
         "apple class action lawsuit"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-20T17:21:13.377Z"
+      "lastUpdated": "2026-12-20T21:35:49.791Z"
     }
   ]
 }

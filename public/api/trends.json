@@ -1,29 +1,24 @@
 {
-  "updatedAt": "2026-12-21T05:39:17.097Z",
+  "updatedAt": "2026-12-21T15:17:53.527Z",
   "count": 1,
   "trends": [
     {
-      "rank": 37,
-      "query": "apple settlement",
-      "searchVolume": 20000,
+      "rank": 166,
+      "query": "apple iphone lawsuit settlement",
+      "searchVolume": 2000,
       "startedAt": "",
       "endedAt": "",
-      "active": true,
+      "active": false,
       "breakdown": [
-        "apple settlement claim",
-        "apple iphone settlement",
-        "iphone settlement claim",
-        "apple iphone lawsuit settlement",
-        "ai settlement",
         "iphone settlement 2026",
-        "apple class action lawsuit"
+        "ai settlement"
       ],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+settlement&tz=420",
-      "increasePercentage": 100,
+      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+iphone+lawsuit+settlement&tz=420",
+      "increasePercentage": 300,
       "source": "serpapi-google-trends",
-      "text": "apple settlement apple settlement claim apple iphone settlement iphone settlement claim apple iphone lawsuit settlement ai settlement iphone settlement 2026 apple class action lawsuit",
-      "trendScore": 51,
-      "detectedAt": "2026-12-21T05:39:02.958Z"
+      "text": "apple iphone lawsuit settlement iphone settlement 2026 ai settlement",
+      "trendScore": 20,
+      "detectedAt": "2026-12-21T15:17:42.945Z"
     }
   ]
 }

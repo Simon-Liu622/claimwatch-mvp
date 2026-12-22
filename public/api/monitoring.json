@@ -1,36 +1,7 @@
 {
-  "updatedAt": "2026-12-22T13:59:23.222Z",
+  "updatedAt": "2026-12-22T23:05:29.476Z",
   "count": 2,
   "items": [
-    {
-      "id": "apple-siri-class-action-deadline",
-      "slug": "apple-siri-class-action-deadline",
-      "title": "Apple Siri Class Action Deadline: Consumer Alert Monitoring",
-      "type": "settlement",
-      "status": "monitoring",
-      "company": "",
-      "brand": "",
-      "product": "apple siri class action deadline",
-      "category": "Consumer monitoring",
-      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
-      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
-      "remedy": "No consumer action is recommended until an official source is attached.",
-      "payoutAmount": "Not verified",
-      "deadline": null,
-      "officialClaimUrl": "",
-      "officialSourceUrl": "",
-      "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+siri+class+action+deadline&tz=420",
-      "sourceAgency": "COMPANY",
-      "sourceConfidence": "trend-only",
-      "searchVolume": 200,
-      "trendScore": 16,
-      "matchedQueries": [
-        "apple siri class action deadline"
-      ],
-      "officialVerified": false,
-      "lastUpdated": "2026-12-22T13:59:10.189Z"
-    },
     {
       "id": "sony-ps5-tariff-refund-ruling",
       "slug": "sony-ps5-tariff-refund-ruling",
@@ -58,7 +29,36 @@
         "sony ps5 tariff refund ruling"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-22T13:59:10.189Z"
+      "lastUpdated": "2026-12-22T23:05:25.498Z"
+    },
+    {
+      "id": "bmw-us-instrument-panel-recall",
+      "slug": "bmw-us-instrument-panel-recall",
+      "title": "Bmw Us Instrument Panel Recall: Consumer Alert Monitoring",
+      "type": "recall",
+      "status": "monitoring",
+      "company": "",
+      "brand": "",
+      "product": "bmw us instrument panel recall",
+      "category": "Recall monitoring",
+      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
+      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
+      "remedy": "No consumer action is recommended until an official source is attached.",
+      "payoutAmount": "Not verified",
+      "deadline": null,
+      "officialClaimUrl": "",
+      "officialSourceUrl": "",
+      "thirdPartySourceUrl": "",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=bmw+us+instrument+panel+recall&tz=420",
+      "sourceAgency": "COMPANY",
+      "sourceConfidence": "trend-only",
+      "searchVolume": 2000,
+      "trendScore": 8,
+      "matchedQueries": [
+        "bmw us instrument panel recall"
+      ],
+      "officialVerified": false,
+      "lastUpdated": "2026-12-22T23:05:25.498Z"
     }
   ]
 }

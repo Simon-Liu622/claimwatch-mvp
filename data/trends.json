@@ -1,11 +1,11 @@
 [
   {
-    "rank": 74,
+    "rank": 157,
     "query": "spring mix recall",
     "searchVolume": 5000,
     "startedAt": "",
     "endedAt": "",
-    "active": true,
+    "active": false,
     "breakdown": [
       "product recall"
     ],
@@ -13,26 +13,26 @@
     "increasePercentage": 200,
     "source": "serpapi-google-trends",
     "text": "spring mix recall product recall",
-    "trendScore": 25,
-    "detectedAt": "2026-12-22T13:59:10.189Z"
+    "trendScore": 10,
+    "detectedAt": "2026-12-22T23:05:25.498Z"
   },
   {
-    "rank": 377,
-    "query": "apple siri class action deadline",
-    "searchVolume": 200,
+    "rank": 163,
+    "query": "bmw us instrument panel recall",
+    "searchVolume": 2000,
     "startedAt": "",
     "endedAt": "",
     "active": false,
     "breakdown": [],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+siri+class+action+deadline&tz=420",
-    "increasePercentage": 75,
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=bmw+us+instrument+panel+recall&tz=420",
+    "increasePercentage": 100,
     "source": "serpapi-google-trends",
-    "text": "apple siri class action deadline",
-    "trendScore": 16,
-    "detectedAt": "2026-12-22T13:59:10.189Z"
+    "text": "bmw us instrument panel recall",
+    "trendScore": 8,
+    "detectedAt": "2026-12-22T23:05:25.498Z"
   },
   {
-    "rank": 355,
+    "rank": 390,
     "query": "sony ps5 tariff refund ruling",
     "searchVolume": 200,
     "startedAt": "",
@@ -44,6 +44,6 @@
     "source": "serpapi-google-trends",
     "text": "sony ps5 tariff refund ruling",
     "trendScore": 8,
-    "detectedAt": "2026-12-22T13:59:10.189Z"
+    "detectedAt": "2026-12-22T23:05:25.498Z"
   }
 ]

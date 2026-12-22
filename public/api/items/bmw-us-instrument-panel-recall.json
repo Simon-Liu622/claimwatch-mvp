@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-22T13:59:23.222Z",
+  "updatedAt": "2026-12-22T23:05:29.476Z",
   "item": {
-    "id": "apple-siri-class-action-deadline",
-    "slug": "apple-siri-class-action-deadline",
-    "title": "Apple Siri Class Action Deadline: Consumer Alert Monitoring",
-    "type": "settlement",
+    "id": "bmw-us-instrument-panel-recall",
+    "slug": "bmw-us-instrument-panel-recall",
+    "title": "Bmw Us Instrument Panel Recall: Consumer Alert Monitoring",
+    "type": "recall",
     "status": "monitoring",
     "company": "",
     "brand": "",
-    "product": "apple siri class action deadline",
-    "category": "Consumer monitoring",
+    "product": "bmw us instrument panel recall",
+    "category": "Recall monitoring",
     "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
     "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
     "remedy": "No consumer action is recommended until an official source is attached.",
@@ -18,16 +18,16 @@
     "officialClaimUrl": "",
     "officialSourceUrl": "",
     "thirdPartySourceUrl": "",
-    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+siri+class+action+deadline&tz=420",
+    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=bmw+us+instrument+panel+recall&tz=420",
     "sourceAgency": "COMPANY",
     "sourceConfidence": "trend-only",
-    "searchVolume": 200,
-    "trendScore": 16,
+    "searchVolume": 2000,
+    "trendScore": 8,
     "matchedQueries": [
-      "apple siri class action deadline"
+      "bmw us instrument panel recall"
     ],
     "officialVerified": false,
-    "lastUpdated": "2026-12-22T13:59:10.189Z",
-    "url": "https://simon622.shop/item/apple-siri-class-action-deadline/"
+    "lastUpdated": "2026-12-22T23:05:25.498Z",
+    "url": "https://simon622.shop/item/bmw-us-instrument-panel-recall/"
   }
 }

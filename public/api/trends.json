@@ -1,38 +1,53 @@
 {
-  "updatedAt": "2026-12-22T00:33:57.080Z",
-  "count": 2,
+  "updatedAt": "2026-12-22T13:59:23.222Z",
+  "count": 3,
   "trends": [
     {
-      "rank": 201,
-      "query": "apple iphone lawsuit settlement",
-      "searchVolume": 2000,
-      "startedAt": "",
-      "endedAt": "",
-      "active": false,
-      "breakdown": [
-        "apple siri class action deadline"
-      ],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+iphone+lawsuit+settlement&tz=420",
-      "increasePercentage": 300,
-      "source": "serpapi-google-trends",
-      "text": "apple iphone lawsuit settlement apple siri class action deadline",
-      "trendScore": 27,
-      "detectedAt": "2026-12-22T00:33:53.695Z"
-    },
-    {
-      "rank": 140,
-      "query": "meta anna's archive piracy lawsuit",
-      "searchVolume": 200,
+      "rank": 74,
+      "query": "spring mix recall",
+      "searchVolume": 5000,
       "startedAt": "",
       "endedAt": "",
       "active": true,
+      "breakdown": [
+        "product recall"
+      ],
+      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=spring+mix+recall&tz=420",
+      "increasePercentage": 200,
+      "source": "serpapi-google-trends",
+      "text": "spring mix recall product recall",
+      "trendScore": 25,
+      "detectedAt": "2026-12-22T13:59:10.189Z"
+    },
+    {
+      "rank": 377,
+      "query": "apple siri class action deadline",
+      "searchVolume": 200,
+      "startedAt": "",
+      "endedAt": "",
+      "active": false,
       "breakdown": [],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=meta+anna%27s+archive+piracy+lawsuit&tz=420",
+      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+siri+class+action+deadline&tz=420",
+      "increasePercentage": 75,
+      "source": "serpapi-google-trends",
+      "text": "apple siri class action deadline",
+      "trendScore": 16,
+      "detectedAt": "2026-12-22T13:59:10.189Z"
+    },
+    {
+      "rank": 355,
+      "query": "sony ps5 tariff refund ruling",
+      "searchVolume": 200,
+      "startedAt": "",
+      "endedAt": "",
+      "active": false,
+      "breakdown": [],
+      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=sony+ps5+tariff+refund+ruling&tz=420",
       "increasePercentage": 50,
       "source": "serpapi-google-trends",
-      "text": "meta anna's archive piracy lawsuit",
-      "trendScore": 23,
-      "detectedAt": "2026-12-22T00:33:53.695Z"
+      "text": "sony ps5 tariff refund ruling",
+      "trendScore": 8,
+      "detectedAt": "2026-12-22T13:59:10.189Z"
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-22T00:33:57.080Z",
+  "updatedAt": "2026-12-22T13:59:23.222Z",
   "count": 2,
   "items": [
     {
-      "id": "apple-iphone-lawsuit-settlement",
-      "slug": "apple-iphone-lawsuit-settlement",
-      "title": "Apple Iphone Lawsuit Settlement: Consumer Alert Monitoring",
+      "id": "apple-siri-class-action-deadline",
+      "slug": "apple-siri-class-action-deadline",
+      "title": "Apple Siri Class Action Deadline: Consumer Alert Monitoring",
       "type": "settlement",
       "status": "monitoring",
       "company": "",
       "brand": "",
-      "product": "apple iphone lawsuit settlement",
+      "product": "apple siri class action deadline",
       "category": "Consumer monitoring",
       "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
       "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
@@ -20,48 +20,45 @@
       "officialClaimUrl": "",
       "officialSourceUrl": "",
       "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+iphone+lawsuit+settlement&tz=420",
-      "sourceAgency": "COURT",
-      "sourceConfidence": "trend-only",
-      "searchVolume": 2000,
-      "trendScore": 27,
-      "matchedQueries": [
-        "apple iphone lawsuit settlement",
-        "iphone settlement 2026",
-        "ai settlement",
-        "apple siri class action deadline"
-      ],
-      "officialVerified": false,
-      "lastUpdated": "2026-12-22T00:33:53.695Z"
-    },
-    {
-      "id": "meta-anna-s-archive-piracy-lawsuit",
-      "slug": "meta-anna-s-archive-piracy-lawsuit",
-      "title": "Meta Anna'S Archive Piracy Lawsuit: Consumer Alert Monitoring",
-      "type": "lawsuit",
-      "status": "monitoring",
-      "company": "",
-      "brand": "",
-      "product": "meta anna's archive piracy lawsuit",
-      "category": "Consumer monitoring",
-      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
-      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
-      "remedy": "No consumer action is recommended until an official source is attached.",
-      "payoutAmount": "Not verified",
-      "deadline": null,
-      "officialClaimUrl": "",
-      "officialSourceUrl": "",
-      "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=meta+anna%27s+archive+piracy+lawsuit&tz=420",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+siri+class+action+deadline&tz=420",
       "sourceAgency": "COMPANY",
       "sourceConfidence": "trend-only",
       "searchVolume": 200,
-      "trendScore": 23,
+      "trendScore": 16,
       "matchedQueries": [
-        "meta anna's archive piracy lawsuit"
+        "apple siri class action deadline"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-22T00:33:53.695Z"
+      "lastUpdated": "2026-12-22T13:59:10.189Z"
+    },
+    {
+      "id": "sony-ps5-tariff-refund-ruling",
+      "slug": "sony-ps5-tariff-refund-ruling",
+      "title": "Sony Ps5 Tariff Refund Ruling: Consumer Alert Monitoring",
+      "type": "refund",
+      "status": "monitoring",
+      "company": "",
+      "brand": "",
+      "product": "sony ps5 tariff refund ruling",
+      "category": "Consumer monitoring",
+      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
+      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
+      "remedy": "No consumer action is recommended until an official source is attached.",
+      "payoutAmount": "Not verified",
+      "deadline": null,
+      "officialClaimUrl": "",
+      "officialSourceUrl": "",
+      "thirdPartySourceUrl": "",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=sony+ps5+tariff+refund+ruling&tz=420",
+      "sourceAgency": "COMPANY",
+      "sourceConfidence": "trend-only",
+      "searchVolume": 200,
+      "trendScore": 8,
+      "matchedQueries": [
+        "sony ps5 tariff refund ruling"
+      ],
+      "officialVerified": false,
+      "lastUpdated": "2026-12-22T13:59:10.189Z"
     }
   ]
 }

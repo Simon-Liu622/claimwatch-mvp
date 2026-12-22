@@ -1,20 +1,34 @@
 [
   {
-    "rank": 166,
+    "rank": 201,
     "query": "apple iphone lawsuit settlement",
     "searchVolume": 2000,
     "startedAt": "",
     "endedAt": "",
     "active": false,
     "breakdown": [
-      "iphone settlement 2026",
-      "ai settlement"
+      "apple siri class action deadline"
     ],
     "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=apple+iphone+lawsuit+settlement&tz=420",
     "increasePercentage": 300,
     "source": "serpapi-google-trends",
-    "text": "apple iphone lawsuit settlement iphone settlement 2026 ai settlement",
-    "trendScore": 20,
-    "detectedAt": "2026-12-21T15:17:42.945Z"
+    "text": "apple iphone lawsuit settlement apple siri class action deadline",
+    "trendScore": 27,
+    "detectedAt": "2026-12-22T00:33:53.695Z"
+  },
+  {
+    "rank": 140,
+    "query": "meta anna's archive piracy lawsuit",
+    "searchVolume": 200,
+    "startedAt": "",
+    "endedAt": "",
+    "active": true,
+    "breakdown": [],
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=meta+anna%27s+archive+piracy+lawsuit&tz=420",
+    "increasePercentage": 50,
+    "source": "serpapi-google-trends",
+    "text": "meta anna's archive piracy lawsuit",
+    "trendScore": 23,
+    "detectedAt": "2026-12-22T00:33:53.695Z"
   }
 ]

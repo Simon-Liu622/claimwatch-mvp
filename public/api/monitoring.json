@@ -1,35 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:47:15.658Z",
-  "count": 1,
-  "items": [
-    {
-      "id": "bmw-us-instrument-panel-recall",
-      "slug": "bmw-us-instrument-panel-recall",
-      "title": "Bmw Us Instrument Panel Recall: Consumer Alert Monitoring",
-      "type": "recall",
-      "status": "monitoring",
-      "company": "",
-      "brand": "",
-      "product": "bmw us instrument panel recall",
-      "category": "Recall monitoring",
-      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
-      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
-      "remedy": "No consumer action is recommended until an official source is attached.",
-      "payoutAmount": "Not verified",
-      "deadline": null,
-      "officialClaimUrl": "",
-      "officialSourceUrl": "",
-      "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=bmw+us+instrument+panel+recall&tz=420",
-      "sourceAgency": "COMPANY",
-      "sourceConfidence": "trend-only",
-      "searchVolume": 2000,
-      "trendScore": 8,
-      "matchedQueries": [
-        "bmw us instrument panel recall"
-      ],
-      "officialVerified": false,
-      "lastUpdated": "2026-12-23T13:47:12.192Z"
-    }
-  ]
+  "updatedAt": "2026-12-23T22:55:22.904Z",
+  "count": 0,
+  "items": []
 }

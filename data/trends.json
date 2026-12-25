@@ -1,6 +1,6 @@
 [
   {
-    "rank": 28,
+    "rank": 22,
     "query": "ford suv toxic fumes recall",
     "searchVolume": 20000,
     "startedAt": "",
@@ -11,10 +11,10 @@
       "ford suv carbon monoxide warning"
     ],
     "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=ford+suv+toxic+fumes+recall&tz=420",
-    "increasePercentage": 600,
+    "increasePercentage": 500,
     "source": "serpapi-google-trends",
     "text": "ford suv toxic fumes recall ford bronco escape carbon monoxide ford suv carbon monoxide warning",
     "trendScore": 28,
-    "detectedAt": "2026-12-25T05:58:28.927Z"
+    "detectedAt": "2026-12-25T13:45:05.365Z"
   }
 ]

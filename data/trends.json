@@ -1,20 +1,17 @@
 [
   {
-    "rank": 22,
-    "query": "ford suv toxic fumes recall",
-    "searchVolume": 20000,
+    "rank": 49,
+    "query": "home run inn pizza recall",
+    "searchVolume": 2000,
     "startedAt": "",
     "endedAt": "",
     "active": true,
-    "breakdown": [
-      "ford bronco escape carbon monoxide",
-      "ford suv carbon monoxide warning"
-    ],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=ford+suv+toxic+fumes+recall&tz=420",
+    "breakdown": [],
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=home+run+inn+pizza+recall&tz=420",
     "increasePercentage": 500,
     "source": "serpapi-google-trends",
-    "text": "ford suv toxic fumes recall ford bronco escape carbon monoxide ford suv carbon monoxide warning",
-    "trendScore": 28,
-    "detectedAt": "2026-12-25T13:45:05.365Z"
+    "text": "home run inn pizza recall",
+    "trendScore": 23,
+    "detectedAt": "2026-12-25T22:53:47.270Z"
   }
 ]

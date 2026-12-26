@@ -1,32 +1,17 @@
 [
   {
-    "rank": 19,
-    "query": "home run inn pizza recall",
-    "searchVolume": 20000,
-    "startedAt": "",
-    "endedAt": "",
-    "active": true,
-    "breakdown": [],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=home+run+inn+pizza+recall&tz=420",
-    "increasePercentage": 700,
-    "source": "serpapi-google-trends",
-    "text": "home run inn pizza recall",
-    "trendScore": 24,
-    "detectedAt": "2026-12-26T13:00:35.530Z"
-  },
-  {
-    "rank": 75,
+    "rank": 141,
     "query": "lawsuit",
-    "searchVolume": 500,
+    "searchVolume": 2000,
     "startedAt": "",
     "endedAt": "",
-    "active": true,
+    "active": false,
     "breakdown": [],
     "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=lawsuit&tz=420",
     "increasePercentage": 300,
     "source": "serpapi-google-trends",
     "text": "lawsuit",
-    "trendScore": 23,
-    "detectedAt": "2026-12-26T13:00:35.530Z"
+    "trendScore": 8,
+    "detectedAt": "2026-12-26T21:48:43.365Z"
   }
 ]

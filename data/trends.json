@@ -1,17 +1,1 @@
-[
-  {
-    "rank": 217,
-    "query": "lawsuit",
-    "searchVolume": 2000,
-    "startedAt": "",
-    "endedAt": "",
-    "active": false,
-    "breakdown": [],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=lawsuit&tz=420",
-    "increasePercentage": 300,
-    "source": "serpapi-google-trends",
-    "text": "lawsuit",
-    "trendScore": 8,
-    "detectedAt": "2026-12-27T05:43:27.281Z"
-  }
-]
+[]

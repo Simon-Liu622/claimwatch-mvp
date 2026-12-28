@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-28T06:29:38.222Z",
-  "trends": 1,
-  "officialItems": 140,
-  "totalItems": 1907,
-  "trendSources": [
-    "serpapi-google-trends"
-  ],
+  "updatedAt": "2026-12-28T22:27:06.202Z",
+  "trends": 0,
+  "officialItems": 145,
+  "totalItems": 1906,
+  "trendSources": [],
   "officialSourceCounts": {
     "FDA": 52,
     "FTC": 13,
     "CPSC": 60,
-    "NHTSA": 15
+    "NHTSA": 20
   }
 }

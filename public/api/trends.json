@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-27T22:15:42.298Z",
+  "updatedAt": "2026-12-28T06:30:15.609Z",
   "count": 1,
   "trends": [
     {
-      "rank": 44,
+      "rank": 133,
       "query": "100 million credit score settlement",
       "searchVolume": 5000,
       "startedAt": "",
       "endedAt": "",
-      "active": true,
+      "active": false,
       "breakdown": [],
       "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=100+million+credit+score+settlement&tz=420",
-      "increasePercentage": 300,
+      "increasePercentage": 200,
       "source": "serpapi-google-trends",
       "text": "100 million credit score settlement",
-      "trendScore": 23,
-      "detectedAt": "2026-12-27T22:15:16.124Z"
+      "trendScore": 8,
+      "detectedAt": "2026-12-28T06:29:38.222Z"
     }
   ]
 }

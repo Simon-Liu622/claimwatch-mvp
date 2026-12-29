@@ -1,17 +1,32 @@
 [
   {
-    "rank": 25,
-    "query": "equifax settlement",
-    "searchVolume": 10000,
+    "rank": 193,
+    "query": "equifax credit score settlement",
+    "searchVolume": 1000,
     "startedAt": "",
     "endedAt": "",
-    "active": true,
+    "active": false,
     "breakdown": [],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=equifax+settlement&tz=420",
-    "increasePercentage": 300,
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=equifax+credit+score+settlement&tz=420",
+    "increasePercentage": 100,
     "source": "serpapi-google-trends",
-    "text": "equifax settlement",
-    "trendScore": 23,
-    "detectedAt": "2026-12-29T07:04:44.812Z"
+    "text": "equifax credit score settlement",
+    "trendScore": 8,
+    "detectedAt": "2026-12-29T19:56:56.480Z"
+  },
+  {
+    "rank": 378,
+    "query": "medically frail medicaid exemption lawsuit",
+    "searchVolume": 100,
+    "startedAt": "",
+    "endedAt": "",
+    "active": false,
+    "breakdown": [],
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=medically+frail+medicaid+exemption+lawsuit&tz=420",
+    "increasePercentage": 50,
+    "source": "serpapi-google-trends",
+    "text": "medically frail medicaid exemption lawsuit",
+    "trendScore": 8,
+    "detectedAt": "2026-12-29T19:56:56.480Z"
   }
 ]

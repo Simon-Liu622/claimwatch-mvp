@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T07:04:47.465Z",
-  "count": 1,
+  "updatedAt": "2026-12-29T19:57:01.944Z",
+  "count": 2,
   "items": [
     {
-      "id": "equifax-settlement",
-      "slug": "equifax-settlement",
-      "title": "Equifax Settlement: Consumer Alert Monitoring",
+      "id": "equifax-credit-score-settlement",
+      "slug": "equifax-credit-score-settlement",
+      "title": "Equifax Credit Score Settlement: Consumer Alert Monitoring",
       "type": "settlement",
       "status": "monitoring",
       "company": "",
       "brand": "",
-      "product": "equifax settlement",
+      "product": "equifax credit score settlement",
       "category": "Consumer monitoring",
       "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
       "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
@@ -20,16 +20,45 @@
       "officialClaimUrl": "",
       "officialSourceUrl": "",
       "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=equifax+settlement&tz=420",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=equifax+credit+score+settlement&tz=420",
       "sourceAgency": "COURT",
       "sourceConfidence": "trend-only",
-      "searchVolume": 10000,
-      "trendScore": 23,
+      "searchVolume": 1000,
+      "trendScore": 8,
       "matchedQueries": [
-        "equifax settlement"
+        "equifax credit score settlement"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-29T07:04:44.812Z"
+      "lastUpdated": "2026-12-29T19:56:56.480Z"
+    },
+    {
+      "id": "medically-frail-medicaid-exemption-lawsuit",
+      "slug": "medically-frail-medicaid-exemption-lawsuit",
+      "title": "Medically Frail Medicaid Exemption Lawsuit: Consumer Alert Monitoring",
+      "type": "lawsuit",
+      "status": "monitoring",
+      "company": "",
+      "brand": "",
+      "product": "medically frail medicaid exemption lawsuit",
+      "category": "Consumer monitoring",
+      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
+      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
+      "remedy": "No consumer action is recommended until an official source is attached.",
+      "payoutAmount": "Not verified",
+      "deadline": null,
+      "officialClaimUrl": "",
+      "officialSourceUrl": "",
+      "thirdPartySourceUrl": "",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=medically+frail+medicaid+exemption+lawsuit&tz=420",
+      "sourceAgency": "COMPANY",
+      "sourceConfidence": "trend-only",
+      "searchVolume": 100,
+      "trendScore": 8,
+      "matchedQueries": [
+        "medically frail medicaid exemption lawsuit"
+      ],
+      "officialVerified": false,
+      "lastUpdated": "2026-12-29T19:56:56.480Z"
     }
   ]
 }

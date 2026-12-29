@@ -1,9 +1,11 @@
 {
-  "updatedAt": "2026-12-28T22:27:06.202Z",
-  "trends": 0,
+  "updatedAt": "2026-12-29T07:04:44.812Z",
+  "trends": 1,
   "officialItems": 145,
-  "totalItems": 1906,
-  "trendSources": [],
+  "totalItems": 1907,
+  "trendSources": [
+    "serpapi-google-trends"
+  ],
   "officialSourceCounts": {
     "FDA": 52,
     "FTC": 13,

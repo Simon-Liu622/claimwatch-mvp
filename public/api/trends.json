@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T06:23:55.069Z",
+  "updatedAt": "2026-12-30T19:30:44.862Z",
   "count": 1,
   "trends": [
     {
-      "rank": 343,
-      "query": "equifax credit score settlement",
-      "searchVolume": 1000,
+      "rank": 394,
+      "query": "where's my refund",
+      "searchVolume": 100,
       "startedAt": "",
       "endedAt": "",
       "active": false,
       "breakdown": [],
-      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=equifax+credit+score+settlement&tz=420",
-      "increasePercentage": 100,
+      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=where%27s+my+refund&tz=420",
+      "increasePercentage": 50,
       "source": "serpapi-google-trends",
-      "text": "equifax credit score settlement",
+      "text": "where's my refund",
       "trendScore": 8,
-      "detectedAt": "2026-12-30T06:23:50.674Z"
+      "detectedAt": "2026-12-30T19:30:16.563Z"
     }
   ]
 }

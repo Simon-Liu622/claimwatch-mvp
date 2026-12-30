@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T06:23:55.069Z",
+  "updatedAt": "2026-12-30T19:30:44.862Z",
   "item": {
-    "id": "equifax-credit-score-settlement",
-    "slug": "equifax-credit-score-settlement",
-    "title": "Equifax Credit Score Settlement: Consumer Alert Monitoring",
-    "type": "settlement",
+    "id": "where-s-my-refund",
+    "slug": "where-s-my-refund",
+    "title": "Where'S My Refund: Consumer Alert Monitoring",
+    "type": "refund",
     "status": "monitoring",
     "company": "",
     "brand": "",
-    "product": "equifax credit score settlement",
+    "product": "where's my refund",
     "category": "Consumer monitoring",
     "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
     "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
@@ -18,16 +18,16 @@
     "officialClaimUrl": "",
     "officialSourceUrl": "",
     "thirdPartySourceUrl": "",
-    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=equifax+credit+score+settlement&tz=420",
-    "sourceAgency": "COURT",
+    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=where%27s+my+refund&tz=420",
+    "sourceAgency": "COMPANY",
     "sourceConfidence": "trend-only",
-    "searchVolume": 1000,
+    "searchVolume": 100,
     "trendScore": 8,
     "matchedQueries": [
-      "equifax credit score settlement"
+      "where's my refund"
     ],
     "officialVerified": false,
-    "lastUpdated": "2026-12-30T06:23:50.674Z",
-    "url": "https://simon622.shop/item/equifax-credit-score-settlement/"
+    "lastUpdated": "2026-12-30T19:30:16.563Z",
+    "url": "https://simon622.shop/item/where-s-my-refund/"
   }
 }

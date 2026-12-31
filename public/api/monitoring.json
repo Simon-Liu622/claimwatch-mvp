@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-30T19:30:44.862Z",
-  "count": 1,
+  "updatedAt": "2026-12-31T06:19:08.796Z",
+  "count": 2,
   "items": [
+    {
+      "id": "hyundai-kia-80-million-settlement",
+      "slug": "hyundai-kia-80-million-settlement",
+      "title": "Hyundai Kia 80 Million Settlement: Consumer Alert Monitoring",
+      "type": "settlement",
+      "status": "monitoring",
+      "company": "",
+      "brand": "",
+      "product": "hyundai kia 80 million settlement",
+      "category": "Consumer monitoring",
+      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
+      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
+      "remedy": "No consumer action is recommended until an official source is attached.",
+      "payoutAmount": "Not verified",
+      "deadline": null,
+      "officialClaimUrl": "",
+      "officialSourceUrl": "",
+      "thirdPartySourceUrl": "",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=hyundai+kia+80+million+settlement&tz=420",
+      "sourceAgency": "COURT",
+      "sourceConfidence": "trend-only",
+      "searchVolume": 2000,
+      "trendScore": 10,
+      "matchedQueries": [
+        "hyundai kia 80 million settlement",
+        "hyundai kia engine reimbursement"
+      ],
+      "officialVerified": false,
+      "lastUpdated": "2026-12-31T06:19:06.376Z"
+    },
     {
       "id": "where-s-my-refund",
       "slug": "where-s-my-refund",
@@ -29,7 +59,7 @@
         "where's my refund"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-30T19:30:16.563Z"
+      "lastUpdated": "2026-12-31T06:19:06.376Z"
     }
   ]
 }

@@ -1,9 +1,26 @@
 {
-  "updatedAt": "2026-12-30T19:30:44.862Z",
-  "count": 1,
+  "updatedAt": "2026-12-31T06:19:08.796Z",
+  "count": 2,
   "trends": [
     {
-      "rank": 394,
+      "rank": 166,
+      "query": "hyundai kia 80 million settlement",
+      "searchVolume": 2000,
+      "startedAt": "",
+      "endedAt": "",
+      "active": false,
+      "breakdown": [
+        "hyundai kia engine reimbursement"
+      ],
+      "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=hyundai+kia+80+million+settlement&tz=420",
+      "increasePercentage": 200,
+      "source": "serpapi-google-trends",
+      "text": "hyundai kia 80 million settlement hyundai kia engine reimbursement",
+      "trendScore": 10,
+      "detectedAt": "2026-12-31T06:19:06.376Z"
+    },
+    {
+      "rank": 416,
       "query": "where's my refund",
       "searchVolume": 100,
       "startedAt": "",
@@ -15,7 +32,7 @@
       "source": "serpapi-google-trends",
       "text": "where's my refund",
       "trendScore": 8,
-      "detectedAt": "2026-12-30T19:30:16.563Z"
+      "detectedAt": "2026-12-31T06:19:06.376Z"
     }
   ]
 }

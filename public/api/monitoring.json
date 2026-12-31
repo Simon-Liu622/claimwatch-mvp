@@ -1,7 +1,36 @@
 {
-  "updatedAt": "2026-12-31T06:19:08.796Z",
+  "updatedAt": "2026-12-31T19:49:48.440Z",
   "count": 2,
   "items": [
+    {
+      "id": "grand-theft-auto-vi-likeness-lawsuit",
+      "slug": "grand-theft-auto-vi-likeness-lawsuit",
+      "title": "Grand Theft Auto Vi Likeness Lawsuit: Consumer Alert Monitoring",
+      "type": "lawsuit",
+      "status": "monitoring",
+      "company": "",
+      "brand": "",
+      "product": "grand theft auto vi likeness lawsuit",
+      "category": "Consumer monitoring",
+      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
+      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
+      "remedy": "No consumer action is recommended until an official source is attached.",
+      "payoutAmount": "Not verified",
+      "deadline": null,
+      "officialClaimUrl": "",
+      "officialSourceUrl": "",
+      "thirdPartySourceUrl": "",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=grand+theft+auto+vi+likeness+lawsuit&tz=420",
+      "sourceAgency": "COMPANY",
+      "sourceConfidence": "trend-only",
+      "searchVolume": 1000,
+      "trendScore": 23,
+      "matchedQueries": [
+        "grand theft auto vi likeness lawsuit"
+      ],
+      "officialVerified": false,
+      "lastUpdated": "2026-12-31T19:49:45.949Z"
+    },
     {
       "id": "hyundai-kia-80-million-settlement",
       "slug": "hyundai-kia-80-million-settlement",
@@ -30,36 +59,7 @@
         "hyundai kia engine reimbursement"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-31T06:19:06.376Z"
-    },
-    {
-      "id": "where-s-my-refund",
-      "slug": "where-s-my-refund",
-      "title": "Where'S My Refund: Consumer Alert Monitoring",
-      "type": "refund",
-      "status": "monitoring",
-      "company": "",
-      "brand": "",
-      "product": "where's my refund",
-      "category": "Consumer monitoring",
-      "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
-      "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
-      "remedy": "No consumer action is recommended until an official source is attached.",
-      "payoutAmount": "Not verified",
-      "deadline": null,
-      "officialClaimUrl": "",
-      "officialSourceUrl": "",
-      "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=where%27s+my+refund&tz=420",
-      "sourceAgency": "COMPANY",
-      "sourceConfidence": "trend-only",
-      "searchVolume": 100,
-      "trendScore": 8,
-      "matchedQueries": [
-        "where's my refund"
-      ],
-      "officialVerified": false,
-      "lastUpdated": "2026-12-31T06:19:06.376Z"
+      "lastUpdated": "2026-12-31T19:49:45.949Z"
     }
   ]
 }

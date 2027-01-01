@@ -1,34 +1,36 @@
 [
   {
-    "rank": 79,
-    "query": "grand theft auto vi likeness lawsuit",
+    "rank": 196,
+    "query": "brie cheese recalled",
     "searchVolume": 10000,
     "startedAt": "",
     "endedAt": "",
-    "active": true,
-    "breakdown": [],
-    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=grand+theft+auto+vi+likeness+lawsuit&tz=420",
+    "active": false,
+    "breakdown": [
+      "nationwide cheese recall listeria"
+    ],
+    "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=brie+cheese+recalled&tz=420",
     "increasePercentage": 200,
     "source": "serpapi-google-trends",
-    "text": "grand theft auto vi likeness lawsuit",
-    "trendScore": 23,
-    "detectedAt": "2027-01-01T06:52:32.316Z"
+    "text": "brie cheese recalled nationwide cheese recall listeria",
+    "trendScore": 18,
+    "detectedAt": "2027-01-01T19:51:16.534Z"
   },
   {
-    "rank": 209,
+    "rank": 192,
     "query": "kia recall",
     "searchVolume": 5000,
     "startedAt": "",
     "endedAt": "",
     "active": false,
     "breakdown": [
-      "kia recalls"
+      "kia"
     ],
     "exploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=kia+recall&tz=420",
-    "increasePercentage": 75,
+    "increasePercentage": 100,
     "source": "serpapi-google-trends",
-    "text": "kia recall kia recalls",
+    "text": "kia recall kia",
     "trendScore": 10,
-    "detectedAt": "2027-01-01T06:52:32.316Z"
+    "detectedAt": "2027-01-01T19:51:16.534Z"
   }
 ]

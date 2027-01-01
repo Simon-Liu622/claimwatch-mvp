@@ -1,0 +1,34 @@
+{
+  "updatedAt": "2027-01-01T06:52:34.380Z",
+  "item": {
+    "id": "kia-recall",
+    "slug": "kia-recall",
+    "title": "Kia Recall: Consumer Alert Monitoring",
+    "type": "recall",
+    "status": "monitoring",
+    "company": "",
+    "brand": "",
+    "product": "kia recall",
+    "category": "Recall monitoring",
+    "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
+    "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
+    "remedy": "No consumer action is recommended until an official source is attached.",
+    "payoutAmount": "Not verified",
+    "deadline": null,
+    "officialClaimUrl": "",
+    "officialSourceUrl": "",
+    "thirdPartySourceUrl": "",
+    "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=kia+recall&tz=420",
+    "sourceAgency": "COMPANY",
+    "sourceConfidence": "trend-only",
+    "searchVolume": 5000,
+    "trendScore": 10,
+    "matchedQueries": [
+      "kia recall",
+      "kia recalls"
+    ],
+    "officialVerified": false,
+    "lastUpdated": "2027-01-01T06:52:32.316Z",
+    "url": "https://simon622.shop/item/kia-recall/"
+  }
+}

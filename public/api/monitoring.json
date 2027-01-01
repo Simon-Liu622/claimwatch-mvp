@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:49:48.440Z",
+  "updatedAt": "2027-01-01T06:52:34.380Z",
   "count": 2,
   "items": [
     {
@@ -23,24 +23,24 @@
       "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=grand+theft+auto+vi+likeness+lawsuit&tz=420",
       "sourceAgency": "COMPANY",
       "sourceConfidence": "trend-only",
-      "searchVolume": 1000,
+      "searchVolume": 10000,
       "trendScore": 23,
       "matchedQueries": [
         "grand theft auto vi likeness lawsuit"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-31T19:49:45.949Z"
+      "lastUpdated": "2027-01-01T06:52:32.316Z"
     },
     {
-      "id": "hyundai-kia-80-million-settlement",
-      "slug": "hyundai-kia-80-million-settlement",
-      "title": "Hyundai Kia 80 Million Settlement: Consumer Alert Monitoring",
-      "type": "settlement",
+      "id": "kia-recall",
+      "slug": "kia-recall",
+      "title": "Kia Recall: Consumer Alert Monitoring",
+      "type": "recall",
       "status": "monitoring",
       "company": "",
       "brand": "",
-      "product": "hyundai kia 80 million settlement",
-      "category": "Consumer monitoring",
+      "product": "kia recall",
+      "category": "Recall monitoring",
       "summary": "This page was surfaced from current search trends and is held in monitoring status until a matching official source is verified.",
       "affectedPeople": "Consumers searching for this alert should confirm details through official sources.",
       "remedy": "No consumer action is recommended until an official source is attached.",
@@ -49,17 +49,17 @@
       "officialClaimUrl": "",
       "officialSourceUrl": "",
       "thirdPartySourceUrl": "",
-      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=hyundai+kia+80+million+settlement&tz=420",
-      "sourceAgency": "COURT",
+      "trendExploreUrl": "https://serpapi.com/search.json?data_type=TIMESERIES&date=now+1-d&engine=google_trends&geo=US&hl=en&q=kia+recall&tz=420",
+      "sourceAgency": "COMPANY",
       "sourceConfidence": "trend-only",
-      "searchVolume": 2000,
+      "searchVolume": 5000,
       "trendScore": 10,
       "matchedQueries": [
-        "hyundai kia 80 million settlement",
-        "hyundai kia engine reimbursement"
+        "kia recall",
+        "kia recalls"
       ],
       "officialVerified": false,
-      "lastUpdated": "2026-12-31T19:49:45.949Z"
+      "lastUpdated": "2027-01-01T06:52:32.316Z"
     }
   ]
 }
